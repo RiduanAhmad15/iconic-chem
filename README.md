@@ -76,8 +76,19 @@ npx wrangler dev          # http://127.0.0.1:8787
 npm test                  # 40 end-to-end checks
 ```
 
+## Stage 3: Mobile front end ✅ (`public/`)
+Vanilla JS single-page app, phone-first, installable (Add to Home Screen).
+- **Login / Request access**, pending message, and a one-time **Admin setup** screen at `/#/setup`
+- **World Map**: 10 worlds × 5 levels, current level glowing, 🎁 milestone and 👑 boss markers
+- **Quiz**: shuffled options, instant ✅/❌ with explanation, combo meter, haptics and sounds (mute in Me)
+- **Results**: stars, XP breakdown, confetti, answer review
+- **Reward reveal**: element tiles flip in, plus a **Share card** (1080×1350 PNG for IG/TikTok stories)
+- **The Grid**: full periodic table, zoom, filters (O-Level focus, metals, states, categories), element card with electron-shell diagram, uses and fun fact, collected via the ElementDex
+- **Trophy Room**, **Me** (rank, stats, avatar element, nickname), **Fix my mistakes**, **Admin** (approve, reject, suspend, stats, toughest questions)
+
+UI smoke test (phone viewport, screenshots to /tmp/shots): `python3 tests/ui_smoke.py`
+
 ## Next stages
-3. Mobile-first front end (World Map, The Grid, Element cards, Quiz, Reward reveal, Trophy Room, Admin)
 4. Deploy to `iconic.listedin.org`
 
 Element physical data: [mendeleev](https://github.com/lmmentel/mendeleev) Python package. Uses, fun facts and questions are written for this app.

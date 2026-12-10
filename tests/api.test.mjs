@@ -64,6 +64,10 @@ r = await stu("GET", "/api/levels/1/questions");
 ok(r.status === 200 && r.data.questions.length === 5 && r.data.questions.every(q => q.answer_index === undefined && !("explanation" in q)), "level 1 questions without answers");
 const l1 = r.data.questions;
 
+r = await stu("POST", "/api/levels/1/check", { question_id: l1[0].id, chosen: answerOf[l1[0].id] });
+ok(r.status === 200 && r.data.correct === true && typeof r.data.explanation === "string", "instant check: correct");
+r = await stu("POST", "/api/levels/2/check", { question_id: 6, chosen: 0 }); ok(r.status === 403, "check on locked level blocked");
+
 // fail first: 2/5
 let answers = l1.map((q, i) => ({ question_id: q.id, chosen: i < 2 ? answerOf[q.id] : (answerOf[q.id] + 1) % 4 }));
 r = await stu("POST", "/api/levels/1/submit", { answers: answers.slice(0, 3) }); ok(r.status === 400, "incomplete submission rejected");

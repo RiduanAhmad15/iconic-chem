@@ -83,6 +83,17 @@ export async function getQuestions(user, env, level) {
       topic: q.topic, element_number: q.element_number, difficulty: q.difficulty })) });
 }
 
+// ---------- instant feedback for one answer (no progress saved; final grading happens on submit) ----------
+export async function checkAnswer(request, user, env, level) {
+  await assertUnlocked(user, env, level);
+  const b = await readJson(request);
+  const q = await env.DB.prepare("SELECT id, answer_index, explanation FROM questions WHERE id=? AND level=?")
+    .bind(Number(b.question_id), level).first();
+  if (!q) throw new HttpError(404, "No such question in this level.");
+  const chosen = Number(b.chosen);
+  return json({ question_id: q.id, correct: chosen === q.answer_index, correct_index: q.answer_index, explanation: q.explanation });
+}
+
 // ---------- grading ----------
 export async function submitLevel(request, user, env, level) {
   await assertUnlocked(user, env, level);

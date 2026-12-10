@@ -4,7 +4,7 @@ import { register, login, logout, requireUser, bootstrapAdmin } from "./auth.js"
 import * as game from "./game.js";
 import * as admin from "./admin.js";
 
-const VERSION = "0.2.0";
+const VERSION = "1.0.0";
 
 async function route(request, env) {
   const url = new URL(request.url);
@@ -34,6 +34,7 @@ async function route(request, env) {
   if (path === "/api/elements" && m === "GET") return game.listElements(env);
   if (path === "/api/levels" && m === "GET") return game.listLevels(user, env);
   if ((match = path.match(/^\/api\/levels\/(\d+)\/questions$/)) && m === "GET") return game.getQuestions(user, env, +match[1]);
+  if ((match = path.match(/^\/api\/levels\/(\d+)\/check$/)) && m === "POST") return game.checkAnswer(request, user, env, +match[1]);
   if ((match = path.match(/^\/api\/levels\/(\d+)\/submit$/)) && m === "POST") return game.submitLevel(request, user, env, +match[1]);
   if (path === "/api/rewards" && m === "GET") return game.listRewards(user, env);
   if ((match = path.match(/^\/api\/rewards\/([a-z]+)\/shared$/)) && m === "POST") return game.markRewardShared(user, env, match[1]);
