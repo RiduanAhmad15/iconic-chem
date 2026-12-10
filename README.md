@@ -42,8 +42,41 @@ npx wrangler d1 execute iconic-db --remote --file=db/seed.sql
 2. The Worker emails **rid.learn@gmail.com** with one-tap Approve / Reject links (tokens stored hashed, with an expiry).
 3. On approval, `status = 'approved'` and the student can log in. Every decision is written to `admin_audit`.
 
+## Stage 2: Worker API ✅ (`src/`, `wrangler.toml`)
+Cloudflare Worker `iconic` → **https://iconic.listedin.org** (static app from `public/`, API under `/api`).
+
+| Route | What it does |
+|---|---|
+| `POST /api/auth/register` | Creates a **pending** account and emails rid.learn@gmail.com a review link |
+| `POST /api/auth/login` / `logout` | Approved users only; HttpOnly + Secure session cookie (30 days); 5 failed tries → 15-min lock |
+| `GET /admin/decide?token=` | Email link → review page with Approve / Reject buttons (single use, 7-day expiry) |
+| `GET /api/me`, `PATCH /api/me` | Profile, XP, streak, stars, avatar element |
+| `GET /api/elements` | All 118 elements |
+| `GET /api/levels` | World map with unlocks, stars and best scores |
+| `GET /api/levels/:n/questions` | 5 questions **without answers** (level must be unlocked) |
+| `POST /api/levels/:n/submit` | Server grading → score, stars, XP, streak, explanations, milestone reward |
+| `GET /api/rewards` | Trophy room (locked rewards stay hidden) |
+| `GET/POST /api/dex…` | ElementDex discoveries and favourites |
+| `GET /api/mistakes` | "Fix my mistakes" review |
+| `GET /api/admin/users`, `POST /api/admin/users/:id/{approve,reject,suspend,reactivate}`, `GET /api/admin/stats` | Admin |
+
+**Scoring:** 10 XP per correct answer (4 on replays), +20 for a first 5/5, +15 for a first clear, plus a daily streak bonus (5 × streak days, capped at 50). Pass = 3/5. Stars: 3/5 = ⭐, 4/5 = ⭐⭐, 5/5 = ⭐⭐⭐.
+
+### One-time Cloudflare setup
+1. **Email Routing** on listedin.org → add **rid.learn@gmail.com** as a destination address and click the verification email.
+2. Worker **iconic** → Settings → Variables and secrets → add secret **`ADMIN_SETUP_KEY`** (any long random string).
+3. Create the admin account once: `POST /api/admin/bootstrap` with `{ "setup_key": "...", "password": "<12+ chars>" }` (the front end will have a screen for this).
+
+### Local development
+```bash
+npm install
+npm run db:local          # local copy of the database
+echo 'ADMIN_SETUP_KEY="local-test-setup-key"' > .dev.vars
+npx wrangler dev          # http://127.0.0.1:8787
+npm test                  # 40 end-to-end checks
+```
+
 ## Next stages
-2. Worker API (auth, approval email, quiz grading, progress)
 3. Mobile-first front end (World Map, The Grid, Element cards, Quiz, Reward reveal, Trophy Room, Admin)
 4. Deploy to `iconic.listedin.org`
 

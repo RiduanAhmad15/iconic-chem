@@ -1,0 +1,33 @@
+name = "iconic"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Live at https://iconic.listedin.org (listedin.org is on this Cloudflare account)
+routes = [{ pattern = "iconic.listedin.org", custom_domain = true }]
+
+# Static front end. API and admin pages are always handled by the Worker first.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*", "/admin/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "iconic-db"
+database_id = "5c4042de-752d-4858-baac-495593546617"
+
+# Admin approval emails via Email Routing.
+# Needs: Email Routing enabled on listedin.org + rid.learn@gmail.com verified as a destination address.
+[[send_email]]
+name = "ADMIN_MAIL"
+destination_address = "rid.learn@gmail.com"
+
+[vars]
+ADMIN_EMAIL = "rid.learn@gmail.com"
+MAIL_FROM = "iconic@listedin.org"
+# Secret (set in the dashboard, never in git): ADMIN_SETUP_KEY
+
+[observability]
+enabled = true
