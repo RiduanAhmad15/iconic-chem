@@ -43,7 +43,7 @@ npx wrangler d1 execute iconic-db --remote --file=db/seed.sql
 3. On approval, `status = 'approved'` and the student can log in. Every decision is written to `admin_audit`.
 
 ## Stage 2: Worker API ✅ (`src/`, `wrangler.toml`)
-Cloudflare Worker `iconic` → **https://iconic.listedin.org** (static app from `public/`, API under `/api`).
+Cloudflare Worker `iconic-chem` → **https://iconic.listedin.org** (static app from `public/`, API under `/api`).
 
 | Route | What it does |
 |---|---|
@@ -64,7 +64,7 @@ Cloudflare Worker `iconic` → **https://iconic.listedin.org** (static app from 
 
 ### One-time Cloudflare setup
 1. **Email Routing** on listedin.org → add **rid.learn@gmail.com** as a destination address and click the verification email.
-2. Worker **iconic** → Settings → Variables and secrets → add secret **`ADMIN_SETUP_KEY`** (any long random string).
+2. Worker **iconic-chem** → Settings → Variables and secrets → add secret **`ADMIN_SETUP_KEY`** (any long random string).
 3. Create the admin account once: `POST /api/admin/bootstrap` with `{ "setup_key": "...", "password": "<12+ chars>" }` (the front end will have a screen for this).
 
 ### Local development
