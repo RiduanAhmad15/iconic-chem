@@ -1,0 +1,377 @@
+[
+ {
+  "id": "banana",
+  "level": 1,
+  "word": "BANANA",
+  "display": "BaNaNa",
+  "language": "English",
+  "meaning": "BANANA",
+  "caption": "You're going Ba-Na-Na! Level 1 cleared.",
+  "gradient": [
+   "#FFD23F",
+   "#FF9F1C"
+  ],
+  "tiles": [
+   {
+    "symbol": "Ba",
+    "number": 56,
+    "name": "Barium",
+    "colour": "#FF9F1C"
+   },
+   {
+    "symbol": "Na",
+    "number": 11,
+    "name": "Sodium",
+    "colour": "#FF4D6D"
+   },
+   {
+    "symbol": "Na",
+    "number": 11,
+    "name": "Sodium",
+    "colour": "#FF4D6D"
+   }
+  ]
+ },
+ {
+  "id": "cantik",
+  "level": 3,
+  "word": "CANTIK",
+  "display": "CaNTiK",
+  "language": "Malay",
+  "meaning": "Cantik = beautiful",
+  "caption": "Cantik gila! That was clean.",
+  "gradient": [
+   "#FF66D8",
+   "#C77DFF"
+  ],
+  "tiles": [
+   {
+    "symbol": "Ca",
+    "number": 20,
+    "name": "Calcium",
+    "colour": "#FF9F1C"
+   },
+   {
+    "symbol": "N",
+    "number": 7,
+    "name": "Nitrogen",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "Ti",
+    "number": 22,
+    "name": "Titanium",
+    "colour": "#FFD23F"
+   },
+   {
+    "symbol": "K",
+    "number": 19,
+    "name": "Potassium",
+    "colour": "#FF4D6D"
+   }
+  ]
+ },
+ {
+  "id": "kpop",
+  "level": 6,
+  "word": "KPOP",
+  "display": "KPOP",
+  "language": "Korean pop culture",
+  "meaning": "K-POP",
+  "caption": "Main-character energy unlocked. 🎤",
+  "gradient": [
+   "#FF4D6D",
+   "#8338EC"
+  ],
+  "tiles": [
+   {
+    "symbol": "K",
+    "number": 19,
+    "name": "Potassium",
+    "colour": "#FF4D6D"
+   },
+   {
+    "symbol": "P",
+    "number": 15,
+    "name": "Phosphorus",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "O",
+    "number": 8,
+    "name": "Oxygen",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "P",
+    "number": 15,
+    "name": "Phosphorus",
+    "colour": "#3A86FF"
+   }
+  ]
+ },
+ {
+  "id": "bagus",
+  "level": 9,
+  "word": "BAGUS",
+  "display": "BAgUS",
+  "language": "Malay",
+  "meaning": "Bagus = great / well done",
+  "caption": "Bagus! Your atoms are aligned.",
+  "gradient": [
+   "#2EC4B6",
+   "#3A86FF"
+  ],
+  "tiles": [
+   {
+    "symbol": "B",
+    "number": 5,
+    "name": "Boron",
+    "colour": "#2EC4B6"
+   },
+   {
+    "symbol": "Ag",
+    "number": 47,
+    "name": "Silver",
+    "colour": "#FFD23F"
+   },
+   {
+    "symbol": "U",
+    "number": 92,
+    "name": "Uranium",
+    "colour": "#9D4EDD"
+   },
+   {
+    "symbol": "S",
+    "number": 16,
+    "name": "Sulfur",
+    "colour": "#3A86FF"
+   }
+  ]
+ },
+ {
+  "id": "chingu",
+  "level": 15,
+  "word": "CHINGEU",
+  "display": "CHInGeU",
+  "language": "Korean",
+  "meaning": "Chingu (친구) = friend",
+  "caption": "The elements are your chingu now. 🤝",
+  "gradient": [
+   "#7BD389",
+   "#2EC4B6"
+  ],
+  "tiles": [
+   {
+    "symbol": "C",
+    "number": 6,
+    "name": "Carbon",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "H",
+    "number": 1,
+    "name": "Hydrogen",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "In",
+    "number": 49,
+    "name": "Indium",
+    "colour": "#7BD389"
+   },
+   {
+    "symbol": "Ge",
+    "number": 32,
+    "name": "Germanium",
+    "colour": "#2EC4B6"
+   },
+   {
+    "symbol": "U",
+    "number": 92,
+    "name": "Uranium",
+    "colour": "#9D4EDD"
+   }
+  ]
+ },
+ {
+  "id": "hebat",
+  "level": 27,
+  "word": "HEBAT",
+  "display": "HeBAt",
+  "language": "Malay",
+  "meaning": "Hebat = awesome / amazing",
+  "caption": "Hebat siot! Halfway to legend.",
+  "gradient": [
+   "#3A86FF",
+   "#8338EC"
+  ],
+  "tiles": [
+   {
+    "symbol": "He",
+    "number": 2,
+    "name": "Helium",
+    "colour": "#FF66D8"
+   },
+   {
+    "symbol": "B",
+    "number": 5,
+    "name": "Boron",
+    "colour": "#2EC4B6"
+   },
+   {
+    "symbol": "At",
+    "number": 85,
+    "name": "Astatine",
+    "colour": "#8338EC"
+   }
+  ]
+ },
+ {
+  "id": "seronok",
+  "level": 35,
+  "word": "SERONOK",
+  "display": "SErONOK",
+  "language": "Malay",
+  "meaning": "Seronok = so much fun",
+  "caption": "Seronok kan? Chemistry hits different.",
+  "gradient": [
+   "#FF9F1C",
+   "#FF4D6D"
+  ],
+  "tiles": [
+   {
+    "symbol": "S",
+    "number": 16,
+    "name": "Sulfur",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "Er",
+    "number": 68,
+    "name": "Erbium",
+    "colour": "#C77DFF"
+   },
+   {
+    "symbol": "O",
+    "number": 8,
+    "name": "Oxygen",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "N",
+    "number": 7,
+    "name": "Nitrogen",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "O",
+    "number": 8,
+    "name": "Oxygen",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "K",
+    "number": 19,
+    "name": "Potassium",
+    "colour": "#FF4D6D"
+   }
+  ]
+ },
+ {
+  "id": "genius",
+  "level": 45,
+  "word": "GENIUS",
+  "display": "GeNiUS",
+  "language": "English",
+  "meaning": "GENIUS",
+  "caption": "Certified big-brain. 🧠",
+  "gradient": [
+   "#9D4EDD",
+   "#FF66D8"
+  ],
+  "tiles": [
+   {
+    "symbol": "Ge",
+    "number": 32,
+    "name": "Germanium",
+    "colour": "#2EC4B6"
+   },
+   {
+    "symbol": "Ni",
+    "number": 28,
+    "name": "Nickel",
+    "colour": "#FFD23F"
+   },
+   {
+    "symbol": "U",
+    "number": 92,
+    "name": "Uranium",
+    "colour": "#9D4EDD"
+   },
+   {
+    "symbol": "S",
+    "number": 16,
+    "name": "Sulfur",
+    "colour": "#3A86FF"
+   }
+  ]
+ },
+ {
+  "id": "champion",
+  "level": 50,
+  "word": "CHAMPION",
+  "display": "CHAmPION",
+  "language": "English",
+  "meaning": "CHAMPION",
+  "caption": "All 50 levels. You are literally ICONIC. 👑",
+  "gradient": [
+   "#FFD23F",
+   "#FF4D6D"
+  ],
+  "tiles": [
+   {
+    "symbol": "C",
+    "number": 6,
+    "name": "Carbon",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "H",
+    "number": 1,
+    "name": "Hydrogen",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "Am",
+    "number": 95,
+    "name": "Americium",
+    "colour": "#9D4EDD"
+   },
+   {
+    "symbol": "P",
+    "number": 15,
+    "name": "Phosphorus",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "I",
+    "number": 53,
+    "name": "Iodine",
+    "colour": "#8338EC"
+   },
+   {
+    "symbol": "O",
+    "number": 8,
+    "name": "Oxygen",
+    "colour": "#3A86FF"
+   },
+   {
+    "symbol": "N",
+    "number": 7,
+    "name": "Nitrogen",
+    "colour": "#3A86FF"
+   }
+  ]
+ }
+]

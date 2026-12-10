@@ -1,0 +1,74 @@
+{
+ "brand": {
+  "app": "ICONIC",
+  "tiles": [
+   {
+    "symbol": "I",
+    "number": 53,
+    "name": "Iodine"
+   },
+   {
+    "symbol": "C",
+    "number": 6,
+    "name": "Carbon"
+   },
+   {
+    "symbol": "O",
+    "number": 8,
+    "name": "Oxygen"
+   },
+   {
+    "symbol": "N",
+    "number": 7,
+    "name": "Nitrogen"
+   },
+   {
+    "symbol": "I",
+    "number": 53,
+    "name": "Iodine"
+   },
+   {
+    "symbol": "C",
+    "number": 6,
+    "name": "Carbon"
+   }
+  ],
+  "tagline": "Be ICONIC. Stay IONIC.",
+  "admin_email": "rid.learn@gmail.com"
+ },
+ "scoring": {
+  "xp_per_correct": 10,
+  "perfect_bonus": 20,
+  "first_clear_bonus": 15,
+  "stars": {
+   "3": 5,
+   "2": 4,
+   "1": 3
+  },
+  "pass_mark": 3,
+  "streak_bonus_per_day": 5,
+  "streak_bonus_cap": 50
+ },
+ "categories": {
+  "Alkali metal": "#FF4D6D",
+  "Alkaline earth metal": "#FF9F1C",
+  "Transition metal": "#FFD23F",
+  "Post-transition metal": "#7BD389",
+  "Metalloid": "#2EC4B6",
+  "Reactive non-metal": "#3A86FF",
+  "Halogen": "#8338EC",
+  "Noble gas": "#FF66D8",
+  "Lanthanide": "#C77DFF",
+  "Actinide": "#9D4EDD"
+ },
+ "access": {
+  "approval_required": true,
+  "admin_email": "rid.learn@gmail.com",
+  "statuses": [
+   "pending",
+   "approved",
+   "rejected",
+   "suspended"
+  ]
+ }
+}

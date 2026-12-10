@@ -1,0 +1,4252 @@
+[
+ {
+  "id": 1,
+  "level": 1,
+  "position": 1,
+  "prompt": "What is the chemical symbol for Hydrogen? 🚀",
+  "options": [
+   "H",
+   "Hn",
+   "He",
+   "Hy"
+  ],
+  "answer_index": 0,
+  "explanation": "Hydrogen = H. Makes up about 75% of all normal matter in the universe.",
+  "topic": "Names & symbols",
+  "element_number": 1,
+  "difficulty": 1
+ },
+ {
+  "id": 2,
+  "level": 1,
+  "position": 2,
+  "prompt": "What is the chemical symbol for Helium? 🎈",
+  "options": [
+   "Hel",
+   "He",
+   "Hm",
+   "H"
+  ],
+  "answer_index": 1,
+  "explanation": "Helium = He. Breathing it makes your voice squeaky because sound travels faster in helium.",
+  "topic": "Names & symbols",
+  "element_number": 2,
+  "difficulty": 1
+ },
+ {
+  "id": 3,
+  "level": 1,
+  "position": 3,
+  "prompt": "What is the chemical symbol for Carbon? 💎",
+  "options": [
+   "C",
+   "Ca",
+   "Cl",
+   "Cn"
+  ],
+  "answer_index": 0,
+  "explanation": "Carbon = C. Diamond and graphite are both pure carbon: same atoms, different arrangement.",
+  "topic": "Names & symbols",
+  "element_number": 6,
+  "difficulty": 1
+ },
+ {
+  "id": 4,
+  "level": 1,
+  "position": 4,
+  "prompt": "What is the chemical symbol for Nitrogen? 🌱",
+  "options": [
+   "Na",
+   "Ni",
+   "Ne",
+   "N"
+  ],
+  "answer_index": 3,
+  "explanation": "Nitrogen = N. 78% of the air you breathe is nitrogen.",
+  "topic": "Names & symbols",
+  "element_number": 7,
+  "difficulty": 1
+ },
+ {
+  "id": 5,
+  "level": 1,
+  "position": 5,
+  "prompt": "What is the chemical symbol for Oxygen? 🫁",
+  "options": [
+   "On",
+   "O",
+   "Oxy",
+   "Ox"
+  ],
+  "answer_index": 1,
+  "explanation": "Oxygen = O. The most abundant element in Earth's crust.",
+  "topic": "Names & symbols",
+  "element_number": 8,
+  "difficulty": 1
+ },
+ {
+  "id": 6,
+  "level": 2,
+  "position": 1,
+  "prompt": "Which element has the symbol 'Li'?",
+  "options": [
+   "Potassium",
+   "Lithium",
+   "Beryllium",
+   "Argon"
+  ],
+  "answer_index": 1,
+  "explanation": "Li is Lithium. So light it floats on oil, and soft enough to cut with a knife.",
+  "topic": "Names & symbols",
+  "element_number": 3,
+  "difficulty": 1
+ },
+ {
+  "id": 7,
+  "level": 2,
+  "position": 2,
+  "prompt": "Which element has the symbol 'Be'?",
+  "options": [
+   "Chlorine",
+   "Silicon",
+   "Magnesium",
+   "Beryllium"
+  ],
+  "answer_index": 3,
+  "explanation": "Be is Beryllium. The James Webb Space Telescope mirrors are made of gold-coated beryllium.",
+  "topic": "Names & symbols",
+  "element_number": 4,
+  "difficulty": 1
+ },
+ {
+  "id": 8,
+  "level": 2,
+  "position": 3,
+  "prompt": "Which element has the symbol 'B'?",
+  "options": [
+   "Boron",
+   "Phosphorus",
+   "Magnesium",
+   "Neon"
+  ],
+  "answer_index": 0,
+  "explanation": "B is Boron. Your school's heat-proof glassware probably contains boron.",
+  "topic": "Names & symbols",
+  "element_number": 5,
+  "difficulty": 1
+ },
+ {
+  "id": 9,
+  "level": 2,
+  "position": 4,
+  "prompt": "Which element has the symbol 'F'?",
+  "options": [
+   "Silicon",
+   "Aluminium",
+   "Fluorine",
+   "Helium"
+  ],
+  "answer_index": 2,
+  "explanation": "F is Fluorine. The most reactive element of all: it even reacts with glass.",
+  "topic": "Names & symbols",
+  "element_number": 9,
+  "difficulty": 1
+ },
+ {
+  "id": 10,
+  "level": 2,
+  "position": 5,
+  "prompt": "Which element has the symbol 'Ne'?",
+  "options": [
+   "Fluorine",
+   "Aluminium",
+   "Chlorine",
+   "Neon"
+  ],
+  "answer_index": 3,
+  "explanation": "Ne is Neon. Neon glows red-orange; other 'neon' sign colours come from other gases.",
+  "topic": "Names & symbols",
+  "element_number": 10,
+  "difficulty": 1
+ },
+ {
+  "id": 11,
+  "level": 3,
+  "position": 1,
+  "prompt": "What is the chemical symbol for Sodium? 🧂",
+  "options": [
+   "Ne",
+   "N",
+   "Na",
+   "So"
+  ],
+  "answer_index": 2,
+  "explanation": "Sodium = Na. Drop it in water and it fizzes, zooms around and can burst into flame.",
+  "topic": "Names & symbols",
+  "element_number": 11,
+  "difficulty": 1
+ },
+ {
+  "id": 12,
+  "level": 3,
+  "position": 2,
+  "prompt": "What is the chemical symbol for Magnesium? 🎆",
+  "options": [
+   "Mg",
+   "Mm",
+   "Ma",
+   "Mag"
+  ],
+  "answer_index": 0,
+  "explanation": "Magnesium = Mg. Burns with a blinding white light. Never look straight at it!",
+  "topic": "Names & symbols",
+  "element_number": 12,
+  "difficulty": 1
+ },
+ {
+  "id": 13,
+  "level": 3,
+  "position": 3,
+  "prompt": "What is the chemical symbol for Aluminium? 🥤",
+  "options": [
+   "Ar",
+   "Am",
+   "Al",
+   "Alu"
+  ],
+  "answer_index": 2,
+  "explanation": "Aluminium = Al. Once more precious than gold. Napoleon III served guests on aluminium plates.",
+  "topic": "Names & symbols",
+  "element_number": 13,
+  "difficulty": 1
+ },
+ {
+  "id": 14,
+  "level": 3,
+  "position": 4,
+  "prompt": "What is the chemical symbol for Silicon? 💻",
+  "options": [
+   "S",
+   "Sn",
+   "Sil",
+   "Si"
+  ],
+  "answer_index": 3,
+  "explanation": "Silicon = Si. Silicon Valley is named after it.",
+  "topic": "Names & symbols",
+  "element_number": 14,
+  "difficulty": 1
+ },
+ {
+  "id": 15,
+  "level": 3,
+  "position": 5,
+  "prompt": "What is the chemical symbol for Phosphorus? 🔥",
+  "options": [
+   "Ps",
+   "P",
+   "Ph",
+   "Pho"
+  ],
+  "answer_index": 1,
+  "explanation": "Phosphorus = P. White phosphorus glows in the dark and catches fire in air.",
+  "topic": "Names & symbols",
+  "element_number": 15,
+  "difficulty": 1
+ },
+ {
+  "id": 16,
+  "level": 4,
+  "position": 1,
+  "prompt": "Which element has the symbol 'S'?",
+  "options": [
+   "Beryllium",
+   "Sodium",
+   "Chlorine",
+   "Sulfur"
+  ],
+  "answer_index": 3,
+  "explanation": "S is Sulfur. The rotten-egg smell comes from hydrogen sulfide, a sulfur compound.",
+  "topic": "Names & symbols",
+  "element_number": 16,
+  "difficulty": 1
+ },
+ {
+  "id": 17,
+  "level": 4,
+  "position": 2,
+  "prompt": "Which element has the symbol 'Cl'?",
+  "options": [
+   "Argon",
+   "Chlorine",
+   "Nitrogen",
+   "Lithium"
+  ],
+  "answer_index": 1,
+  "explanation": "Cl is Chlorine. A toxic green gas, yet half of table salt.",
+  "topic": "Names & symbols",
+  "element_number": 17,
+  "difficulty": 1
+ },
+ {
+  "id": 18,
+  "level": 4,
+  "position": 3,
+  "prompt": "Which element has the symbol 'Ar'?",
+  "options": [
+   "Oxygen",
+   "Hydrogen",
+   "Argon",
+   "Phosphorus"
+  ],
+  "answer_index": 2,
+  "explanation": "Ar is Argon. Its name comes from Greek for 'lazy' because it barely reacts.",
+  "topic": "Names & symbols",
+  "element_number": 18,
+  "difficulty": 1
+ },
+ {
+  "id": 19,
+  "level": 4,
+  "position": 4,
+  "prompt": "Which element has the symbol 'K'?",
+  "options": [
+   "Sulfur",
+   "Potassium",
+   "Beryllium",
+   "Boron"
+  ],
+  "answer_index": 1,
+  "explanation": "K is Potassium. Reacts with water so violently that it bursts into a lilac flame.",
+  "topic": "Names & symbols",
+  "element_number": 19,
+  "difficulty": 1
+ },
+ {
+  "id": 20,
+  "level": 4,
+  "position": 5,
+  "prompt": "Which element has the symbol 'Ca'?",
+  "options": [
+   "Oxygen",
+   "Hydrogen",
+   "Calcium",
+   "Neon"
+  ],
+  "answer_index": 2,
+  "explanation": "Ca is Calcium. The most common metal in your body.",
+  "topic": "Names & symbols",
+  "element_number": 20,
+  "difficulty": 1
+ },
+ {
+  "id": 21,
+  "level": 5,
+  "position": 1,
+  "prompt": "Which element has atomic number 6?",
+  "options": [
+   "Carbon",
+   "Hydrogen",
+   "Silicon",
+   "Sodium"
+  ],
+  "answer_index": 0,
+  "explanation": "Atomic number 6 means 6 protons: Carbon (C).",
+  "topic": "Names & symbols",
+  "element_number": 6,
+  "difficulty": 1
+ },
+ {
+  "id": 22,
+  "level": 5,
+  "position": 2,
+  "prompt": "Which element has atomic number 8?",
+  "options": [
+   "Sodium",
+   "Aluminium",
+   "Oxygen",
+   "Hydrogen"
+  ],
+  "answer_index": 2,
+  "explanation": "Atomic number 8 means 8 protons: Oxygen (O).",
+  "topic": "Names & symbols",
+  "element_number": 8,
+  "difficulty": 1
+ },
+ {
+  "id": 23,
+  "level": 5,
+  "position": 3,
+  "prompt": "Which element has atomic number 11?",
+  "options": [
+   "Chlorine",
+   "Carbon",
+   "Helium",
+   "Sodium"
+  ],
+  "answer_index": 3,
+  "explanation": "Atomic number 11 means 11 protons: Sodium (Na).",
+  "topic": "Names & symbols",
+  "element_number": 11,
+  "difficulty": 1
+ },
+ {
+  "id": 24,
+  "level": 5,
+  "position": 4,
+  "prompt": "Which element has atomic number 17?",
+  "options": [
+   "Chlorine",
+   "Aluminium",
+   "Lithium",
+   "Magnesium"
+  ],
+  "answer_index": 0,
+  "explanation": "Atomic number 17 means 17 protons: Chlorine (Cl).",
+  "topic": "Names & symbols",
+  "element_number": 17,
+  "difficulty": 1
+ },
+ {
+  "id": 25,
+  "level": 5,
+  "position": 5,
+  "prompt": "Which element has atomic number 20?",
+  "options": [
+   "Aluminium",
+   "Sodium",
+   "Calcium",
+   "Neon"
+  ],
+  "answer_index": 2,
+  "explanation": "Atomic number 20 means 20 protons: Calcium (Ca).",
+  "topic": "Names & symbols",
+  "element_number": 20,
+  "difficulty": 1
+ },
+ {
+  "id": 26,
+  "level": 6,
+  "position": 1,
+  "prompt": "How many protons are in an atom of Oxygen?",
+  "options": [
+   "8",
+   "7",
+   "16",
+   "9"
+  ],
+  "answer_index": 0,
+  "explanation": "Protons = atomic number = 8.",
+  "topic": "Atomic structure",
+  "element_number": 8,
+  "difficulty": 1
+ },
+ {
+  "id": 27,
+  "level": 6,
+  "position": 2,
+  "prompt": "Which particle has a relative charge of -1?",
+  "options": [
+   "Neutron",
+   "Proton",
+   "Electron",
+   "Nucleus"
+  ],
+  "answer_index": 2,
+  "explanation": "Electrons are negative, protons positive, neutrons neutral.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 28,
+  "level": 6,
+  "position": 3,
+  "prompt": "How many protons are in an atom of Sodium?",
+  "options": [
+   "11",
+   "10",
+   "23",
+   "12"
+  ],
+  "answer_index": 0,
+  "explanation": "Protons = atomic number = 11.",
+  "topic": "Atomic structure",
+  "element_number": 11,
+  "difficulty": 1
+ },
+ {
+  "id": 29,
+  "level": 6,
+  "position": 4,
+  "prompt": "How many neutrons are in Potassium-39?",
+  "options": [
+   "19",
+   "20",
+   "58",
+   "39"
+  ],
+  "answer_index": 1,
+  "explanation": "Neutrons = mass number - protons = 39 - 19 = 20.",
+  "topic": "Atomic structure",
+  "element_number": 19,
+  "difficulty": 1
+ },
+ {
+  "id": 30,
+  "level": 6,
+  "position": 5,
+  "prompt": "Why do isotopes of the same element have the same chemical properties?",
+  "options": [
+   "They have the same mass",
+   "They have the same number of neutrons",
+   "They have the same electron arrangement",
+   "They are all radioactive"
+  ],
+  "answer_index": 2,
+  "explanation": "Chemistry is decided by electrons, and isotopes have identical electron arrangements.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 31,
+  "level": 7,
+  "position": 1,
+  "prompt": "Where are protons and neutrons found?",
+  "options": [
+   "Spread evenly through the atom",
+   "Only in the outer shell",
+   "In the electron shells",
+   "In the nucleus"
+  ],
+  "answer_index": 3,
+  "explanation": "The tiny nucleus holds the protons and neutrons; electrons orbit in shells.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 32,
+  "level": 7,
+  "position": 2,
+  "prompt": "An ion X²⁺ has 10 electrons. How many protons does X have?",
+  "options": [
+   "10",
+   "2",
+   "8",
+   "12"
+  ],
+  "answer_index": 3,
+  "explanation": "It lost 2 electrons to become 2+, so the atom had 12 electrons and 12 protons (magnesium).",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 33,
+  "level": 7,
+  "position": 3,
+  "prompt": "How many protons are in an atom of Chlorine?",
+  "options": [
+   "16",
+   "17",
+   "35",
+   "18"
+  ],
+  "answer_index": 1,
+  "explanation": "Protons = atomic number = 17.",
+  "topic": "Atomic structure",
+  "element_number": 17,
+  "difficulty": 1
+ },
+ {
+  "id": 34,
+  "level": 7,
+  "position": 4,
+  "prompt": "What is the relative charge of a neutron?",
+  "options": [
+   "+2",
+   "-1",
+   "+1",
+   "0"
+  ],
+  "answer_index": 3,
+  "explanation": "Neutron = neutral.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 35,
+  "level": 7,
+  "position": 5,
+  "prompt": "How many neutrons are in Fluorine-19?",
+  "options": [
+   "10",
+   "28",
+   "9",
+   "19"
+  ],
+  "answer_index": 0,
+  "explanation": "Neutrons = mass number - protons = 19 - 9 = 10.",
+  "topic": "Atomic structure",
+  "element_number": 9,
+  "difficulty": 1
+ },
+ {
+  "id": 36,
+  "level": 8,
+  "position": 1,
+  "prompt": "Why is an atom electrically neutral?",
+  "options": [
+   "It has equal protons and neutrons",
+   "It has equal numbers of protons and electrons",
+   "Electrons have no charge",
+   "Neutrons cancel the charge"
+  ],
+  "answer_index": 1,
+  "explanation": "+ charges of protons exactly balance - charges of electrons.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 37,
+  "level": 8,
+  "position": 2,
+  "prompt": "How many neutrons are in Carbon-12?",
+  "options": [
+   "7",
+   "12",
+   "6",
+   "18"
+  ],
+  "answer_index": 2,
+  "explanation": "Neutrons = mass number - protons = 12 - 6 = 6.",
+  "topic": "Atomic structure",
+  "element_number": 6,
+  "difficulty": 1
+ },
+ {
+  "id": 38,
+  "level": 8,
+  "position": 3,
+  "prompt": "An ion Y⁻ has 18 electrons. Which element is Y?",
+  "options": [
+   "Argon",
+   "Potassium",
+   "Sulfur",
+   "Chlorine"
+  ],
+  "answer_index": 3,
+  "explanation": "Y gained 1 electron, so it has 17 protons: chlorine.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 39,
+  "level": 8,
+  "position": 4,
+  "prompt": "An atom has 11 protons and 12 neutrons. What is its mass number?",
+  "options": [
+   "11",
+   "12",
+   "23",
+   "34"
+  ],
+  "answer_index": 2,
+  "explanation": "Mass number = 11 + 12 = 23. It is sodium-23.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 40,
+  "level": 8,
+  "position": 5,
+  "prompt": "Carbon-12 and carbon-14 are isotopes. How many more neutrons does C-14 have?",
+  "options": [
+   "2",
+   "1",
+   "6",
+   "14"
+  ],
+  "answer_index": 0,
+  "explanation": "Mass numbers differ by 2, protons are the same, so neutrons differ by 2.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 41,
+  "level": 9,
+  "position": 1,
+  "prompt": "Which particle has (almost) no mass compared to the others?",
+  "options": [
+   "Electron",
+   "Proton",
+   "Neutron",
+   "They all have the same mass"
+  ],
+  "answer_index": 0,
+  "explanation": "An electron's mass is about 1/1840 of a proton's.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 42,
+  "level": 9,
+  "position": 2,
+  "prompt": "What is the mass (nucleon) number?",
+  "options": [
+   "Neutrons only",
+   "Protons + electrons",
+   "Protons + neutrons",
+   "Electrons + neutrons"
+  ],
+  "answer_index": 2,
+  "explanation": "Nucleons are the particles in the nucleus: protons and neutrons.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 43,
+  "level": 9,
+  "position": 3,
+  "prompt": "Which statement about the nucleus is TRUE?",
+  "options": [
+   "It contains electrons",
+   "It takes up most of the atom's volume",
+   "It contains almost all the mass of the atom",
+   "It is negatively charged"
+  ],
+  "answer_index": 2,
+  "explanation": "The nucleus is tiny but holds nearly all the mass. The atom is mostly empty space!",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 44,
+  "level": 9,
+  "position": 4,
+  "prompt": "How many protons are in an atom of Calcium?",
+  "options": [
+   "40",
+   "19",
+   "20",
+   "21"
+  ],
+  "answer_index": 2,
+  "explanation": "Protons = atomic number = 20.",
+  "topic": "Atomic structure",
+  "element_number": 20,
+  "difficulty": 1
+ },
+ {
+  "id": 45,
+  "level": 9,
+  "position": 5,
+  "prompt": "Chlorine's relative atomic mass is 35.5, not a whole number. Why?",
+  "options": [
+   "Chlorine atoms are broken",
+   "It is measured wrongly",
+   "Electrons add 0.5",
+   "It is an average of its isotopes (Cl-35 and Cl-37)"
+  ],
+  "answer_index": 3,
+  "explanation": "Ar is a weighted average of the masses of all naturally occurring isotopes.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 46,
+  "level": 10,
+  "position": 1,
+  "prompt": "Isotopes of an element have the same number of ___ but different numbers of ___.",
+  "options": [
+   "neutrons; protons",
+   "protons; electrons",
+   "electrons; protons",
+   "protons; neutrons"
+  ],
+  "answer_index": 3,
+  "explanation": "Same element = same protons. Isotopes differ only in neutrons.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 47,
+  "level": 10,
+  "position": 2,
+  "prompt": "How many neutrons are in Sodium-23?",
+  "options": [
+   "34",
+   "23",
+   "12",
+   "11"
+  ],
+  "answer_index": 2,
+  "explanation": "Neutrons = mass number - protons = 23 - 11 = 12.",
+  "topic": "Atomic structure",
+  "element_number": 11,
+  "difficulty": 1
+ },
+ {
+  "id": 48,
+  "level": 10,
+  "position": 3,
+  "prompt": "What does the atomic (proton) number tell you?",
+  "options": [
+   "The number of protons plus neutrons",
+   "The number of neutrons",
+   "The number of electron shells",
+   "The number of protons in an atom"
+  ],
+  "answer_index": 3,
+  "explanation": "Atomic number = number of protons. It is the element's ID.",
+  "topic": "Atomic structure",
+  "element_number": null,
+  "difficulty": 1
+ },
+ {
+  "id": 49,
+  "level": 10,
+  "position": 4,
+  "prompt": "How many neutrons are in Aluminium-27?",
+  "options": [
+   "13",
+   "40",
+   "27",
+   "14"
+  ],
+  "answer_index": 3,
+  "explanation": "Neutrons = mass number - protons = 27 - 13 = 14.",
+  "topic": "Atomic structure",
+  "element_number": 13,
+  "difficulty": 1
+ },
+ {
+  "id": 50,
+  "level": 10,
+  "position": 5,
+  "prompt": "How many protons are in an atom of Magnesium?",
+  "options": [
+   "13",
+   "12",
+   "24",
+   "11"
+  ],
+  "answer_index": 1,
+  "explanation": "Protons = atomic number = 12.",
+  "topic": "Atomic structure",
+  "element_number": 12,
+  "difficulty": 1
+ },
+ {
+  "id": 51,
+  "level": 11,
+  "position": 1,
+  "prompt": "How many valence (outer-shell) electrons does Phosphorus have?",
+  "options": [
+   "4",
+   "1",
+   "5",
+   "6"
+  ],
+  "answer_index": 2,
+  "explanation": "Phosphorus is 2,8,5, so the outer shell has 5.",
+  "topic": "Electronic configuration",
+  "element_number": 15,
+  "difficulty": 2
+ },
+ {
+  "id": 52,
+  "level": 11,
+  "position": 2,
+  "prompt": "What is the electronic configuration of the sodium ion Na⁺?",
+  "options": [
+   "2,8,2",
+   "2,7",
+   "2,8",
+   "2,8,1"
+  ],
+  "answer_index": 2,
+  "explanation": "Na (2,8,1) loses its 1 outer electron, giving 2,8, the same as neon.",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 53,
+  "level": 11,
+  "position": 3,
+  "prompt": "Which element has the electronic configuration 2,6?",
+  "options": [
+   "Calcium",
+   "Sodium",
+   "Hydrogen",
+   "Oxygen"
+  ],
+  "answer_index": 3,
+  "explanation": "Add up the electrons: 2,6 = 8 electrons → Oxygen.",
+  "topic": "Electronic configuration",
+  "element_number": 8,
+  "difficulty": 2
+ },
+ {
+  "id": 54,
+  "level": 11,
+  "position": 4,
+  "prompt": "Element Q has 3 shells and 2 valence electrons. What is Q?",
+  "options": [
+   "Aluminium",
+   "Magnesium",
+   "Beryllium",
+   "Calcium"
+  ],
+  "answer_index": 1,
+  "explanation": "Period 3, Group 2 → 2,8,2 = magnesium (12 protons).",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 55,
+  "level": 11,
+  "position": 5,
+  "prompt": "Which element has the electronic configuration 2,8,4?",
+  "options": [
+   "Carbon",
+   "Nitrogen",
+   "Silicon",
+   "Hydrogen"
+  ],
+  "answer_index": 2,
+  "explanation": "Add up the electrons: 2,8,4 = 14 electrons → Silicon.",
+  "topic": "Electronic configuration",
+  "element_number": 14,
+  "difficulty": 2
+ },
+ {
+  "id": 56,
+  "level": 12,
+  "position": 1,
+  "prompt": "What is the electronic configuration of Nitrogen (atomic number 7)?",
+  "options": [
+   "2,6",
+   "2,4",
+   "2,5",
+   "2,7"
+  ],
+  "answer_index": 2,
+  "explanation": "Fill shells 2, then 8, then 8: 2,5.",
+  "topic": "Electronic configuration",
+  "element_number": 7,
+  "difficulty": 2
+ },
+ {
+  "id": 57,
+  "level": 12,
+  "position": 2,
+  "prompt": "What is the electronic configuration of Argon (atomic number 18)?",
+  "options": [
+   "2,8,8,1",
+   "2,8,8",
+   "2,8,7",
+   "2,8,8,2"
+  ],
+  "answer_index": 1,
+  "explanation": "Fill shells 2, then 8, then 8: 2,8,8.",
+  "topic": "Electronic configuration",
+  "element_number": 18,
+  "difficulty": 2
+ },
+ {
+  "id": 58,
+  "level": 12,
+  "position": 3,
+  "prompt": "What is the electronic configuration of Sulfur (atomic number 16)?",
+  "options": [
+   "2,8,5",
+   "2,8,8",
+   "2,8,7",
+   "2,8,6"
+  ],
+  "answer_index": 3,
+  "explanation": "Fill shells 2, then 8, then 8: 2,8,6.",
+  "topic": "Electronic configuration",
+  "element_number": 16,
+  "difficulty": 2
+ },
+ {
+  "id": 59,
+  "level": 12,
+  "position": 4,
+  "prompt": "How many valence (outer-shell) electrons does Beryllium have?",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "5"
+  ],
+  "answer_index": 0,
+  "explanation": "Beryllium is 2,2, so the outer shell has 2.",
+  "topic": "Electronic configuration",
+  "element_number": 4,
+  "difficulty": 2
+ },
+ {
+  "id": 60,
+  "level": 12,
+  "position": 5,
+  "prompt": "How many valence (outer-shell) electrons does Fluorine have?",
+  "options": [
+   "5",
+   "7",
+   "6",
+   "8"
+  ],
+  "answer_index": 1,
+  "explanation": "Fluorine is 2,7, so the outer shell has 7.",
+  "topic": "Electronic configuration",
+  "element_number": 9,
+  "difficulty": 2
+ },
+ {
+  "id": 61,
+  "level": 13,
+  "position": 1,
+  "prompt": "Which configuration is that of a noble gas?",
+  "options": [
+   "2,8,7",
+   "2,8,8,1",
+   "2,8,1",
+   "2,8,8"
+  ],
+  "answer_index": 3,
+  "explanation": "2,8,8 is argon, a full outer shell.",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 62,
+  "level": 13,
+  "position": 2,
+  "prompt": "What is the electronic configuration of the oxide ion O²⁻?",
+  "options": [
+   "2,6",
+   "2,4",
+   "2,8",
+   "2,8,2"
+  ],
+  "answer_index": 2,
+  "explanation": "O (2,6) gains 2 electrons, giving 2,8, the same as neon.",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 63,
+  "level": 13,
+  "position": 3,
+  "prompt": "Which element has the electronic configuration 2,8,7?",
+  "options": [
+   "Fluorine",
+   "Chlorine",
+   "Sodium",
+   "Silicon"
+  ],
+  "answer_index": 1,
+  "explanation": "Add up the electrons: 2,8,7 = 17 electrons → Chlorine.",
+  "topic": "Electronic configuration",
+  "element_number": 17,
+  "difficulty": 2
+ },
+ {
+  "id": 64,
+  "level": 13,
+  "position": 4,
+  "prompt": "Atoms react to achieve the electronic configuration of which group?",
+  "options": [
+   "Halogens",
+   "Transition metals",
+   "Noble gases (Group 18)",
+   "Alkali metals"
+  ],
+  "answer_index": 2,
+  "explanation": "Losing, gaining or sharing electrons gives atoms a stable noble-gas configuration.",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 65,
+  "level": 13,
+  "position": 5,
+  "prompt": "Which element has the electronic configuration 2,8,2?",
+  "options": [
+   "Sodium",
+   "Helium",
+   "Boron",
+   "Magnesium"
+  ],
+  "answer_index": 3,
+  "explanation": "Add up the electrons: 2,8,2 = 12 electrons → Magnesium.",
+  "topic": "Electronic configuration",
+  "element_number": 12,
+  "difficulty": 2
+ },
+ {
+  "id": 66,
+  "level": 14,
+  "position": 1,
+  "prompt": "Why are noble gases so unreactive?",
+  "options": [
+   "They are too heavy",
+   "They have no electrons",
+   "They have a full outer shell (stable configuration)",
+   "They are gases"
+  ],
+  "answer_index": 2,
+  "explanation": "A full outer shell (duplet for He, octet for the rest) means no need to gain, lose or share.",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 67,
+  "level": 14,
+  "position": 2,
+  "prompt": "What is the electronic configuration of Sodium (atomic number 11)?",
+  "options": [
+   "2,8,3",
+   "2,8,1",
+   "2,8",
+   "2,8,2"
+  ],
+  "answer_index": 1,
+  "explanation": "Fill shells 2, then 8, then 8: 2,8,1.",
+  "topic": "Electronic configuration",
+  "element_number": 11,
+  "difficulty": 2
+ },
+ {
+  "id": 68,
+  "level": 14,
+  "position": 3,
+  "prompt": "Which element has the electronic configuration 2,8,8,1?",
+  "options": [
+   "Chlorine",
+   "Potassium",
+   "Oxygen",
+   "Silicon"
+  ],
+  "answer_index": 1,
+  "explanation": "Add up the electrons: 2,8,8,1 = 19 electrons → Potassium.",
+  "topic": "Electronic configuration",
+  "element_number": 19,
+  "difficulty": 2
+ },
+ {
+  "id": 69,
+  "level": 14,
+  "position": 4,
+  "prompt": "How many valence (outer-shell) electrons does Carbon have?",
+  "options": [
+   "4",
+   "7",
+   "3",
+   "6"
+  ],
+  "answer_index": 0,
+  "explanation": "Carbon is 2,4, so the outer shell has 4.",
+  "topic": "Electronic configuration",
+  "element_number": 6,
+  "difficulty": 2
+ },
+ {
+  "id": 70,
+  "level": 14,
+  "position": 5,
+  "prompt": "What is the maximum number of electrons in the FIRST shell?",
+  "options": [
+   "8",
+   "18",
+   "1",
+   "2"
+  ],
+  "answer_index": 3,
+  "explanation": "First shell: 2. Second and third (for O-Level): 8.",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 71,
+  "level": 15,
+  "position": 1,
+  "prompt": "The number of occupied electron shells tells you an element's ___.",
+  "options": [
+   "Mass number",
+   "Period",
+   "Group",
+   "Number of neutrons"
+  ],
+  "answer_index": 1,
+  "explanation": "Shells = period. Outer electrons = group.",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 72,
+  "level": 15,
+  "position": 2,
+  "prompt": "An element has electronic configuration 2,8,7. Which group is it in?",
+  "options": [
+   "Group 17",
+   "Group 7",
+   "Group 3",
+   "Group 8"
+  ],
+  "answer_index": 0,
+  "explanation": "7 outer electrons → Group 17 (the halogens). Three shells → Period 3. It is chlorine.",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 73,
+  "level": 15,
+  "position": 3,
+  "prompt": "How many valence (outer-shell) electrons does an element in Group 2 have?",
+  "options": [
+   "6",
+   "2",
+   "1",
+   "8"
+  ],
+  "answer_index": 1,
+  "explanation": "For Groups 1 to 2 and 13 to 17, the group tells you the outer electrons (Group 13 → 3, ... Group 17 → 7).",
+  "topic": "Electronic configuration",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 74,
+  "level": 15,
+  "position": 4,
+  "prompt": "How many valence (outer-shell) electrons does Aluminium have?",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "3"
+  ],
+  "answer_index": 3,
+  "explanation": "Aluminium is 2,8,3, so the outer shell has 3.",
+  "topic": "Electronic configuration",
+  "element_number": 13,
+  "difficulty": 2
+ },
+ {
+  "id": 75,
+  "level": 15,
+  "position": 5,
+  "prompt": "What is the electronic configuration of Calcium (atomic number 20)?",
+  "options": [
+   "2,8,8,1",
+   "2,8,8,2",
+   "2,8,8,8",
+   "8,2"
+  ],
+  "answer_index": 1,
+  "explanation": "Fill shells 2, then 8, then 8: 2,8,8,2.",
+  "topic": "Electronic configuration",
+  "element_number": 20,
+  "difficulty": 2
+ },
+ {
+  "id": 76,
+  "level": 16,
+  "position": 1,
+  "prompt": "Where are the metals found on the periodic table?",
+  "options": [
+   "Top row only",
+   "Left side and centre",
+   "Bottom row only",
+   "Right side only"
+  ],
+  "answer_index": 1,
+  "explanation": "Over 75% of elements are metals, on the left and in the middle block.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 77,
+  "level": 16,
+  "position": 2,
+  "prompt": "Which period is Iodine (I) in?",
+  "options": [
+   "Period 5",
+   "Period 6",
+   "Period 4",
+   "Period 3"
+  ],
+  "answer_index": 0,
+  "explanation": "Iodine has 5 occupied shells → Period 5.",
+  "topic": "Periodic trends",
+  "element_number": 53,
+  "difficulty": 2
+ },
+ {
+  "id": 78,
+  "level": 16,
+  "position": 3,
+  "prompt": "Which pair is in the SAME group?",
+  "options": [
+   "Carbon and nitrogen",
+   "Lithium and potassium",
+   "Sodium and magnesium",
+   "Lithium and beryllium"
+  ],
+  "answer_index": 1,
+  "explanation": "Li and K are both Group 1 alkali metals.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 79,
+  "level": 16,
+  "position": 4,
+  "prompt": "Which group is Bromine (Br) in?",
+  "options": [
+   "Group 2",
+   "Group 18",
+   "Group 17",
+   "Group 15"
+  ],
+  "answer_index": 2,
+  "explanation": "Bromine is in Group 17.",
+  "topic": "Periodic trends",
+  "element_number": 35,
+  "difficulty": 2
+ },
+ {
+  "id": 80,
+  "level": 16,
+  "position": 5,
+  "prompt": "Going ACROSS a period from left to right, elements change from ___.",
+  "options": [
+   "Metals to non-metals",
+   "Unreactive to reactive",
+   "Non-metals to metals",
+   "Gases to solids"
+  ],
+  "answer_index": 0,
+  "explanation": "Left side: metals (Na, Mg, Al). Right side: non-metals (S, Cl, Ar).",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 81,
+  "level": 17,
+  "position": 1,
+  "prompt": "Elements in the same group have similar chemical properties because they have the same ___.",
+  "options": [
+   "Number of neutrons",
+   "Number of shells",
+   "Mass number",
+   "Number of valence electrons"
+  ],
+  "answer_index": 3,
+  "explanation": "Same outer electrons → react in similar ways.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 82,
+  "level": 17,
+  "position": 2,
+  "prompt": "Oxides of non-metals such as SO₂ and CO₂ are usually ___.",
+  "options": [
+   "Acidic",
+   "Metallic",
+   "Basic",
+   "Amphoteric"
+  ],
+  "answer_index": 0,
+  "explanation": "They dissolve in water to form acidic solutions.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 83,
+  "level": 17,
+  "position": 3,
+  "prompt": "Which group is Neon (Ne) in?",
+  "options": [
+   "Group 13",
+   "Group 17",
+   "Group 14",
+   "Group 18"
+  ],
+  "answer_index": 3,
+  "explanation": "Neon is in Group 18.",
+  "topic": "Periodic trends",
+  "element_number": 10,
+  "difficulty": 2
+ },
+ {
+  "id": 84,
+  "level": 17,
+  "position": 4,
+  "prompt": "Which period is Iron (Fe) in?",
+  "options": [
+   "Period 2",
+   "Period 7",
+   "Period 4",
+   "Period 1"
+  ],
+  "answer_index": 2,
+  "explanation": "Iron has 4 occupied shells → Period 4.",
+  "topic": "Periodic trends",
+  "element_number": 26,
+  "difficulty": 2
+ },
+ {
+  "id": 85,
+  "level": 17,
+  "position": 5,
+  "prompt": "The modern periodic table arranges elements in order of increasing ___.",
+  "options": [
+   "Melting point",
+   "Proton (atomic) number",
+   "Date discovered",
+   "Relative atomic mass"
+  ],
+  "answer_index": 1,
+  "explanation": "Mendeleev used mass; today we use proton number, which fixes a few swaps (like Ar and K).",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 86,
+  "level": 18,
+  "position": 1,
+  "prompt": "Which element is a metalloid (has properties of both metals and non-metals)?",
+  "options": [
+   "Argon",
+   "Sodium",
+   "Silicon",
+   "Sulfur"
+  ],
+  "answer_index": 2,
+  "explanation": "Silicon conducts a little: perfect for computer chips.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 87,
+  "level": 18,
+  "position": 2,
+  "prompt": "The vertical columns of the periodic table are called ___.",
+  "options": [
+   "Periods",
+   "Groups",
+   "Series",
+   "Blocks"
+  ],
+  "answer_index": 1,
+  "explanation": "Columns = groups (similar properties). Rows = periods.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 88,
+  "level": 18,
+  "position": 3,
+  "prompt": "Metals usually form ___ ions.",
+  "options": [
+   "No",
+   "Positive",
+   "Negative",
+   "Neutral"
+  ],
+  "answer_index": 1,
+  "explanation": "Metals lose electrons → positive ions (cations).",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 89,
+  "level": 18,
+  "position": 4,
+  "prompt": "Who is known as the 'father' of the periodic table?",
+  "options": [
+   "Dmitri Mendeleev",
+   "Albert Einstein",
+   "Isaac Newton",
+   "Marie Curie"
+  ],
+  "answer_index": 0,
+  "explanation": "Mendeleev left gaps for undiscovered elements and predicted their properties. Iconic.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 90,
+  "level": 18,
+  "position": 5,
+  "prompt": "Which period is Sulfur (S) in?",
+  "options": [
+   "Period 1",
+   "Period 5",
+   "Period 7",
+   "Period 3"
+  ],
+  "answer_index": 3,
+  "explanation": "Sulfur has 3 occupied shells → Period 3.",
+  "topic": "Periodic trends",
+  "element_number": 16,
+  "difficulty": 2
+ },
+ {
+  "id": 91,
+  "level": 19,
+  "position": 1,
+  "prompt": "Which group is Lithium (Li) in?",
+  "options": [
+   "Group 18",
+   "Group 1",
+   "Group 2",
+   "Group 15"
+  ],
+  "answer_index": 1,
+  "explanation": "Lithium is in Group 1.",
+  "topic": "Periodic trends",
+  "element_number": 3,
+  "difficulty": 2
+ },
+ {
+  "id": 92,
+  "level": 19,
+  "position": 2,
+  "prompt": "Which group is Nitrogen (N) in?",
+  "options": [
+   "Group 2",
+   "Group 15",
+   "Group 13",
+   "Group 18"
+  ],
+  "answer_index": 1,
+  "explanation": "Nitrogen is in Group 15.",
+  "topic": "Periodic trends",
+  "element_number": 7,
+  "difficulty": 2
+ },
+ {
+  "id": 93,
+  "level": 19,
+  "position": 3,
+  "prompt": "Oxides of metals are usually ___.",
+  "options": [
+   "Basic",
+   "Acidic",
+   "Explosive",
+   "Neutral"
+  ],
+  "answer_index": 0,
+  "explanation": "e.g. MgO, Na₂O are basic. Non-metal oxides like CO₂ and SO₂ are acidic.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 94,
+  "level": 19,
+  "position": 4,
+  "prompt": "Which period is Helium (He) in?",
+  "options": [
+   "Period 5",
+   "Period 1",
+   "Period 3",
+   "Period 7"
+  ],
+  "answer_index": 1,
+  "explanation": "Helium has 1 occupied shell → Period 1.",
+  "topic": "Periodic trends",
+  "element_number": 2,
+  "difficulty": 2
+ },
+ {
+  "id": 95,
+  "level": 19,
+  "position": 5,
+  "prompt": "Non-metals (except noble gases) usually form ___ ions.",
+  "options": [
+   "No",
+   "Positive",
+   "Neutral",
+   "Negative"
+  ],
+  "answer_index": 3,
+  "explanation": "Non-metals gain electrons → negative ions (anions).",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 96,
+  "level": 20,
+  "position": 1,
+  "prompt": "Which of these is an amphoteric oxide (reacts with both acids and bases)?",
+  "options": [
+   "Aluminium oxide",
+   "Sodium oxide",
+   "Magnesium oxide",
+   "Carbon dioxide"
+  ],
+  "answer_index": 0,
+  "explanation": "Al₂O₃ and ZnO are amphoteric.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 97,
+  "level": 20,
+  "position": 2,
+  "prompt": "Which group is Silicon (Si) in?",
+  "options": [
+   "Group 1",
+   "Group 2",
+   "Group 15",
+   "Group 14"
+  ],
+  "answer_index": 3,
+  "explanation": "Silicon is in Group 14.",
+  "topic": "Periodic trends",
+  "element_number": 14,
+  "difficulty": 2
+ },
+ {
+  "id": 98,
+  "level": 20,
+  "position": 3,
+  "prompt": "Which pair is in the SAME period?",
+  "options": [
+   "Sodium and potassium",
+   "Fluorine and chlorine",
+   "Helium and neon",
+   "Sodium and chlorine"
+  ],
+  "answer_index": 3,
+  "explanation": "Na and Cl are both in Period 3.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 99,
+  "level": 20,
+  "position": 4,
+  "prompt": "Going DOWN a group of metals, metallic character ___.",
+  "options": [
+   "Increases",
+   "Stays the same",
+   "Disappears",
+   "Decreases"
+  ],
+  "answer_index": 0,
+  "explanation": "Outer electrons are further from the nucleus, so they are lost more easily.",
+  "topic": "Periodic trends",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 100,
+  "level": 20,
+  "position": 5,
+  "prompt": "Which period is Potassium (K) in?",
+  "options": [
+   "Period 4",
+   "Period 7",
+   "Period 3",
+   "Period 6"
+  ],
+  "answer_index": 0,
+  "explanation": "Potassium has 4 occupied shells → Period 4.",
+  "topic": "Periodic trends",
+  "element_number": 19,
+  "difficulty": 2
+ },
+ {
+  "id": 101,
+  "level": 21,
+  "position": 1,
+  "prompt": "Group 1 elements are called the ___.",
+  "options": [
+   "Alkaline earth metals",
+   "Halogens",
+   "Alkali metals",
+   "Noble gases"
+  ],
+  "answer_index": 2,
+  "explanation": "They react with water to form alkaline solutions.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 102,
+  "level": 21,
+  "position": 2,
+  "prompt": "Spot an alkali metal (Group 1) 👀",
+  "options": [
+   "Chlorine",
+   "Rhodium",
+   "Potassium",
+   "Zinc"
+  ],
+  "answer_index": 2,
+  "explanation": "Potassium (K) is an alkali metal (Group 1). Reacts with water so violently that it bursts into a lilac flame.",
+  "topic": "Group 1 alkali metals",
+  "element_number": 19,
+  "difficulty": 2
+ },
+ {
+  "id": 103,
+  "level": 21,
+  "position": 3,
+  "prompt": "Going down Group 1, melting point ___.",
+  "options": [
+   "Decreases",
+   "Doubles",
+   "Increases",
+   "Stays the same"
+  ],
+  "answer_index": 0,
+  "explanation": "Li melts at 181 °C, Cs at only 28 °C.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 104,
+  "level": 21,
+  "position": 4,
+  "prompt": "Rubidium is below potassium in Group 1. Predict its reaction with water.",
+  "options": [
+   "The same as sodium",
+   "No reaction",
+   "Slower than lithium",
+   "Even more violent than potassium"
+  ],
+  "answer_index": 3,
+  "explanation": "Trend: reactivity increases down the group.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 105,
+  "level": 21,
+  "position": 5,
+  "prompt": "How many electrons does a Group 1 atom lose when it reacts?",
+  "options": [
+   "7",
+   "1",
+   "2",
+   "0"
+  ],
+  "answer_index": 1,
+  "explanation": "Lose 1 → stable noble gas configuration, forming a 1+ ion.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 106,
+  "level": 22,
+  "position": 1,
+  "prompt": "Which gas 'pops' with a lighted splint when Group 1 metals react with water?",
+  "options": [
+   "Chlorine",
+   "Carbon dioxide",
+   "Oxygen",
+   "Hydrogen"
+  ],
+  "answer_index": 3,
+  "explanation": "The squeaky pop test is for hydrogen.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 107,
+  "level": 22,
+  "position": 2,
+  "prompt": "Only ONE of these is an alkali metal (Group 1). Which?",
+  "options": [
+   "Silver",
+   "Calcium",
+   "Caesium",
+   "Magnesium"
+  ],
+  "answer_index": 2,
+  "explanation": "Caesium (Cs) is an alkali metal (Group 1). The most reactive metal you can safely study; it explodes in water.",
+  "topic": "Group 1 alkali metals",
+  "element_number": 55,
+  "difficulty": 2
+ },
+ {
+  "id": 108,
+  "level": 22,
+  "position": 3,
+  "prompt": "Going down Group 1, reactivity ___.",
+  "options": [
+   "First increases then decreases",
+   "Decreases",
+   "Increases",
+   "Stays the same"
+  ],
+  "answer_index": 2,
+  "explanation": "The outer electron is further from the nucleus and is lost more easily.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 109,
+  "level": 22,
+  "position": 4,
+  "prompt": "Which Group 1 metal is the LEAST reactive?",
+  "options": [
+   "Potassium",
+   "Lithium",
+   "Caesium",
+   "Sodium"
+  ],
+  "answer_index": 1,
+  "explanation": "Top of the group = least reactive.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 110,
+  "level": 22,
+  "position": 5,
+  "prompt": "Which product forms when sodium burns in oxygen?",
+  "options": [
+   "Sodium hydride",
+   "Sodium chloride",
+   "Sodium hydroxide",
+   "Sodium oxide"
+  ],
+  "answer_index": 3,
+  "explanation": "4Na + O₂ → 2Na₂O",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 111,
+  "level": 23,
+  "position": 1,
+  "prompt": "Universal indicator added to water after sodium reacts will turn ___.",
+  "options": [
+   "Purple / blue (alkaline)",
+   "Green (neutral)",
+   "Colourless",
+   "Red (acidic)"
+  ],
+  "answer_index": 0,
+  "explanation": "NaOH is a strong alkali.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 112,
+  "level": 23,
+  "position": 2,
+  "prompt": "What do you observe when potassium is added to water?",
+  "options": [
+   "It forms a white solid and stops",
+   "It fizzes, moves around and burns with a lilac flame",
+   "It sinks and does nothing",
+   "It glows red and sinks"
+  ],
+  "answer_index": 1,
+  "explanation": "K is more reactive than Na. The hydrogen produced ignites.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 113,
+  "level": 23,
+  "position": 3,
+  "prompt": "Freshly cut sodium is shiny but quickly turns dull. Why?",
+  "options": [
+   "It absorbs light",
+   "It melts",
+   "It reacts with oxygen in air to form an oxide layer",
+   "It evaporates"
+  ],
+  "answer_index": 2,
+  "explanation": "Tarnishing = the surface forms an oxide.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 114,
+  "level": 23,
+  "position": 4,
+  "prompt": "Alkali metals are good conductors of electricity because ___.",
+  "options": [
+   "They are soft",
+   "They have delocalised (free-moving) electrons",
+   "They are stored in oil",
+   "They react with water"
+  ],
+  "answer_index": 1,
+  "explanation": "Metallic bonding gives a 'sea' of mobile electrons.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 115,
+  "level": 23,
+  "position": 5,
+  "prompt": "Which word best describes the physical nature of Group 1 metals?",
+  "options": [
+   "Soft (can be cut with a knife)",
+   "Liquid",
+   "Brittle",
+   "Very hard"
+  ],
+  "answer_index": 0,
+  "explanation": "Unlike most metals, they are soft and have low densities.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 116,
+  "level": 24,
+  "position": 1,
+  "prompt": "Find an alkali metal (Group 1) in the line-up:",
+  "options": [
+   "Boron",
+   "Rhodium",
+   "Rubidium",
+   "Strontium"
+  ],
+  "answer_index": 2,
+  "explanation": "Rubidium (Rb) is an alkali metal (Group 1). Melts on a hot day at about 39 °C.",
+  "topic": "Group 1 alkali metals",
+  "element_number": 37,
+  "difficulty": 2
+ },
+ {
+  "id": 117,
+  "level": 24,
+  "position": 2,
+  "prompt": "Which salt is commonly called 'table salt'?",
+  "options": [
+   "Sodium carbonate",
+   "Sodium chloride",
+   "Potassium chloride",
+   "Lithium chloride"
+  ],
+  "answer_index": 1,
+  "explanation": "NaCl: seasoning since ancient times.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 118,
+  "level": 24,
+  "position": 3,
+  "prompt": "Pick out an alkali metal (Group 1):",
+  "options": [
+   "Helium",
+   "Chlorine",
+   "Lithium",
+   "Iron"
+  ],
+  "answer_index": 2,
+  "explanation": "Lithium (Li) is an alkali metal (Group 1). So light it floats on oil, and soft enough to cut with a knife.",
+  "topic": "Group 1 alkali metals",
+  "element_number": 3,
+  "difficulty": 2
+ },
+ {
+  "id": 119,
+  "level": 24,
+  "position": 4,
+  "prompt": "Caesium is so reactive because its outer electron is ___.",
+  "options": [
+   "Very far from the nucleus and weakly attracted",
+   "Paired up",
+   "Very close to the nucleus",
+   "Shared with other atoms"
+  ],
+  "answer_index": 0,
+  "explanation": "More shells → more shielding → the electron is lost easily.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 120,
+  "level": 24,
+  "position": 5,
+  "prompt": "Sodium reacts with water to give ___.",
+  "options": [
+   "Sodium hydroxide and oxygen",
+   "Sodium oxide and oxygen",
+   "Sodium hydroxide and hydrogen",
+   "Sodium chloride and water"
+  ],
+  "answer_index": 2,
+  "explanation": "2Na + 2H₂O → 2NaOH + H₂",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 121,
+  "level": 25,
+  "position": 1,
+  "prompt": "Group 1 metals compared to transition metals have ___.",
+  "options": [
+   "Higher density",
+   "Higher melting points",
+   "Lower density and melting points",
+   "More coloured compounds"
+  ],
+  "answer_index": 2,
+  "explanation": "Na floats on water. Iron definitely doesn't!",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 122,
+  "level": 25,
+  "position": 2,
+  "prompt": "Which of these is an alkali metal (Group 1)?",
+  "options": [
+   "Palladium",
+   "Rhodium",
+   "Carbon",
+   "Sodium"
+  ],
+  "answer_index": 3,
+  "explanation": "Sodium (Na) is an alkali metal (Group 1). Drop it in water and it fizzes, zooms around and can burst into flame.",
+  "topic": "Group 1 alkali metals",
+  "element_number": 11,
+  "difficulty": 2
+ },
+ {
+  "id": 123,
+  "level": 25,
+  "position": 3,
+  "prompt": "What is the formula of the ion formed by lithium?",
+  "options": [
+   "Li²⁺",
+   "Li⁻",
+   "Li⁺",
+   "Li₂⁺"
+  ],
+  "answer_index": 2,
+  "explanation": "Group 1 → 1+ charge.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 124,
+  "level": 25,
+  "position": 4,
+  "prompt": "Why are alkali metals stored in oil?",
+  "options": [
+   "To make them softer",
+   "Oil makes them less dense",
+   "To keep them shiny for display",
+   "To stop them reacting with air and water"
+  ],
+  "answer_index": 3,
+  "explanation": "They react so readily that oil is used as a protective barrier.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 125,
+  "level": 25,
+  "position": 5,
+  "prompt": "What is the formula of potassium chloride?",
+  "options": [
+   "KCl",
+   "PCl",
+   "K₂Cl",
+   "KCl₂"
+  ],
+  "answer_index": 0,
+  "explanation": "K⁺ and Cl⁻ combine 1:1.",
+  "topic": "Group 1 alkali metals",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 126,
+  "level": 26,
+  "position": 1,
+  "prompt": "Chlorine water is added to potassium bromide solution. What happens?",
+  "options": [
+   "The solution turns orange-brown as bromine is displaced",
+   "A white precipitate forms",
+   "Chlorine is displaced",
+   "No reaction"
+  ],
+  "answer_index": 0,
+  "explanation": "A more reactive halogen displaces a less reactive one: Cl₂ + 2KBr → 2KCl + Br₂.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 127,
+  "level": 26,
+  "position": 2,
+  "prompt": "Noble gases exist as ___.",
+  "options": [
+   "Ions",
+   "Diatomic molecules",
+   "Giant lattices",
+   "Single atoms (monatomic)"
+  ],
+  "answer_index": 3,
+  "explanation": "A full outer shell means they don't need to bond, even with each other.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 128,
+  "level": 26,
+  "position": 3,
+  "prompt": "Predict the appearance of astatine (below iodine).",
+  "options": [
+   "A colourless liquid",
+   "A pale yellow gas",
+   "A green gas",
+   "A dark solid"
+  ],
+  "answer_index": 3,
+  "explanation": "Following the trend: darker and more solid down the group.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 129,
+  "level": 26,
+  "position": 4,
+  "prompt": "Group 18 elements are called the ___.",
+  "options": [
+   "Inert metals",
+   "Rare earths",
+   "Noble gases",
+   "Halogens"
+  ],
+  "answer_index": 2,
+  "explanation": "Noble = they don't mix with the 'commoners'.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 130,
+  "level": 26,
+  "position": 5,
+  "prompt": "Only ONE of these is a noble gas. Which?",
+  "options": [
+   "Phosphorus",
+   "Argon",
+   "Antimony",
+   "Chlorine"
+  ],
+  "answer_index": 1,
+  "explanation": "Argon (Ar) is a noble gas. Its name comes from Greek for 'lazy' because it barely reacts.",
+  "topic": "Group 17 & 18",
+  "element_number": 18,
+  "difficulty": 2
+ },
+ {
+  "id": 131,
+  "level": 27,
+  "position": 1,
+  "prompt": "Halogens exist as ___.",
+  "options": [
+   "Ions in air",
+   "Giant metallic lattices",
+   "Diatomic molecules (e.g. Cl₂)",
+   "Single atoms"
+  ],
+  "answer_index": 2,
+  "explanation": "Two atoms share a pair of electrons: a covalent bond.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 132,
+  "level": 27,
+  "position": 2,
+  "prompt": "Spot a noble gas 👀",
+  "options": [
+   "Aluminium",
+   "Nitrogen",
+   "Helium",
+   "Hydrogen"
+  ],
+  "answer_index": 2,
+  "explanation": "Helium (He) is a noble gas. Breathing it makes your voice squeaky because sound travels faster in helium.",
+  "topic": "Group 17 & 18",
+  "element_number": 2,
+  "difficulty": 2
+ },
+ {
+  "id": 133,
+  "level": 27,
+  "position": 3,
+  "prompt": "Going down Group 17, reactivity ___.",
+  "options": [
+   "Increases",
+   "Increases then decreases",
+   "Decreases",
+   "Stays the same"
+  ],
+  "answer_index": 2,
+  "explanation": "It's harder to gain an electron when the outer shell is further from the nucleus.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 134,
+  "level": 27,
+  "position": 4,
+  "prompt": "Why is helium used in balloons instead of hydrogen?",
+  "options": [
+   "Helium is coloured",
+   "Helium is unreactive and won't explode",
+   "Helium is lighter than hydrogen",
+   "Hydrogen is too heavy"
+  ],
+  "answer_index": 1,
+  "explanation": "Hydrogen is lighter but flammable. Look up the Hindenburg disaster.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 135,
+  "level": 27,
+  "position": 5,
+  "prompt": "Going down Group 18, boiling point ___.",
+  "options": [
+   "They have no boiling point",
+   "Decreases",
+   "Increases",
+   "Stays the same"
+  ],
+  "answer_index": 2,
+  "explanation": "Helium boils at about -269 °C, radon at about -62 °C.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 136,
+  "level": 28,
+  "position": 1,
+  "prompt": "Which of these is a halogen?",
+  "options": [
+   "Bromine",
+   "Cobalt",
+   "Silicon",
+   "Silver"
+  ],
+  "answer_index": 0,
+  "explanation": "Bromine (Br) is a halogen. One of only two elements that are liquid at room temperature.",
+  "topic": "Group 17 & 18",
+  "element_number": 35,
+  "difficulty": 2
+ },
+ {
+  "id": 137,
+  "level": 28,
+  "position": 2,
+  "prompt": "What is the state of bromine at room temperature?",
+  "options": [
+   "Liquid",
+   "Plasma",
+   "Gas",
+   "Solid"
+  ],
+  "answer_index": 0,
+  "explanation": "Bromine is a reddish-brown liquid that gives off a brown vapour.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 138,
+  "level": 28,
+  "position": 3,
+  "prompt": "The ion formed from chlorine is called ___.",
+  "options": [
+   "Chlorate, Cl²⁻",
+   "Chlorine, Cl⁺",
+   "Chloride, Cl⁻",
+   "Chloride, Cl⁺"
+  ],
+  "answer_index": 2,
+  "explanation": "Non-metal ions end in '-ide'.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 139,
+  "level": 28,
+  "position": 4,
+  "prompt": "What is the state of iodine at room temperature?",
+  "options": [
+   "Liquid",
+   "It doesn't exist",
+   "Solid",
+   "Gas"
+  ],
+  "answer_index": 2,
+  "explanation": "Iodine is a grey-black solid that sublimes into a purple vapour.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 140,
+  "level": 28,
+  "position": 5,
+  "prompt": "Which halogen is used to kill bacteria in swimming pools?",
+  "options": [
+   "Iodine",
+   "Chlorine",
+   "Fluorine",
+   "Bromine only"
+  ],
+  "answer_index": 1,
+  "explanation": "Chlorine compounds disinfect pool and drinking water.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 141,
+  "level": 29,
+  "position": 1,
+  "prompt": "Which statement about fluorine is correct?",
+  "options": [
+   "It is a liquid",
+   "It is the least reactive halogen",
+   "It is the most reactive halogen",
+   "It is a noble gas"
+  ],
+  "answer_index": 2,
+  "explanation": "Top of Group 17 = most reactive.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 142,
+  "level": 29,
+  "position": 2,
+  "prompt": "Going down Group 17, melting and boiling points ___.",
+  "options": [
+   "Increase",
+   "Decrease",
+   "Stay the same",
+   "Fluctuate randomly"
+  ],
+  "answer_index": 0,
+  "explanation": "Bigger molecules → stronger forces between molecules → gas → liquid → solid.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 143,
+  "level": 29,
+  "position": 3,
+  "prompt": "Going down Group 17, the colour of halogens gets ___.",
+  "options": [
+   "Lighter",
+   "Rainbow",
+   "Darker",
+   "No colour change"
+  ],
+  "answer_index": 2,
+  "explanation": "F₂ pale yellow → Cl₂ greenish-yellow → Br₂ reddish-brown → I₂ purple-black.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 144,
+  "level": 29,
+  "position": 4,
+  "prompt": "Group 17 elements are called the ___.",
+  "options": [
+   "Chalcogens",
+   "Noble gases",
+   "Alkali metals",
+   "Halogens"
+  ],
+  "answer_index": 3,
+  "explanation": "'Halogen' means 'salt-former'.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 145,
+  "level": 29,
+  "position": 5,
+  "prompt": "Which of these is a noble gas?",
+  "options": [
+   "Indium",
+   "Arsenic",
+   "Zinc",
+   "Xenon"
+  ],
+  "answer_index": 3,
+  "explanation": "Xenon (Xe) is a noble gas. Its name means 'stranger' in Greek.",
+  "topic": "Group 17 & 18",
+  "element_number": 54,
+  "difficulty": 2
+ },
+ {
+  "id": 146,
+  "level": 30,
+  "position": 1,
+  "prompt": "What is the colour of chlorine gas?",
+  "options": [
+   "Greenish-yellow",
+   "Colourless",
+   "Reddish-brown",
+   "Purple"
+  ],
+  "answer_index": 0,
+  "explanation": "'Chloros' is Greek for pale green.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 147,
+  "level": 30,
+  "position": 2,
+  "prompt": "How many electrons does a halogen atom gain when it forms an ion?",
+  "options": [
+   "0",
+   "1",
+   "7",
+   "2"
+  ],
+  "answer_index": 1,
+  "explanation": "7 outer electrons + 1 = full octet → X⁻ ion.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 148,
+  "level": 30,
+  "position": 3,
+  "prompt": "Which mixture shows NO reaction?",
+  "options": [
+   "Bromine + potassium iodide",
+   "Chlorine + potassium iodide",
+   "Chlorine + potassium bromide",
+   "Iodine + potassium chloride solution"
+  ],
+  "answer_index": 3,
+  "explanation": "Iodine is less reactive than chlorine, so it cannot displace it.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 149,
+  "level": 30,
+  "position": 4,
+  "prompt": "Spot a halogen 👀",
+  "options": [
+   "Nitrogen",
+   "Fluorine",
+   "Yttrium",
+   "Manganese"
+  ],
+  "answer_index": 1,
+  "explanation": "Fluorine (F) is a halogen. The most reactive element of all: it even reacts with glass.",
+  "topic": "Group 17 & 18",
+  "element_number": 9,
+  "difficulty": 2
+ },
+ {
+  "id": 150,
+  "level": 30,
+  "position": 5,
+  "prompt": "Why is argon used in light bulbs instead of air?",
+  "options": [
+   "It conducts electricity",
+   "It is cheaper than air",
+   "It glows brightly",
+   "It is unreactive, so the hot filament won't burn"
+  ],
+  "answer_index": 3,
+  "explanation": "Oxygen would react with the hot tungsten filament.",
+  "topic": "Group 17 & 18",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 151,
+  "level": 31,
+  "position": 1,
+  "prompt": "Which element is used for this? Old light bulb filaments: the highest melting point metal",
+  "options": [
+   "Carbon",
+   "Gallium",
+   "Neodymium",
+   "Tungsten"
+  ],
+  "answer_index": 3,
+  "explanation": "💡 Tungsten (W). Highest melting point of any metal: over 3,400 °C.",
+  "topic": "Real-life applications",
+  "element_number": 74,
+  "difficulty": 2
+ },
+ {
+  "id": 152,
+  "level": 31,
+  "position": 2,
+  "prompt": "Which element is used for this? The best electrical conductor; mirrors and jewellery",
+  "options": [
+   "Vanadium",
+   "Barium",
+   "Tin",
+   "Silver"
+  ],
+  "answer_index": 3,
+  "explanation": "🥈 Silver (Ag). The best conductor of electricity of all metals.",
+  "topic": "Real-life applications",
+  "element_number": 47,
+  "difficulty": 2
+ },
+ {
+  "id": 153,
+  "level": 31,
+  "position": 3,
+  "prompt": "Only ONE of these is a transition metal. Which?",
+  "options": [
+   "Carbon",
+   "Bromine",
+   "Lithium",
+   "Manganese"
+  ],
+  "answer_index": 3,
+  "explanation": "Manganese (Mn) is a transition metal. Needed by your body in tiny amounts for healthy bones.",
+  "topic": "Transition metals",
+  "element_number": 25,
+  "difficulty": 2
+ },
+ {
+  "id": 154,
+  "level": 31,
+  "position": 4,
+  "prompt": "Which element is used for this? Shiny plating on taps and motorbikes",
+  "options": [
+   "Lead",
+   "Carbon",
+   "Chromium",
+   "Europium"
+  ],
+  "answer_index": 2,
+  "explanation": "✨ Chromium (Cr). Gives rubies their red and emeralds their green.",
+  "topic": "Real-life applications",
+  "element_number": 24,
+  "difficulty": 2
+ },
+ {
+  "id": 155,
+  "level": 31,
+  "position": 5,
+  "prompt": "Find a transition metal in the line-up:",
+  "options": [
+   "Palladium",
+   "Sulfur",
+   "Fluorine",
+   "Xenon"
+  ],
+  "answer_index": 0,
+  "explanation": "Palladium (Pd) is a transition metal. Can soak up 900 times its own volume of hydrogen.",
+  "topic": "Transition metals",
+  "element_number": 46,
+  "difficulty": 2
+ },
+ {
+  "id": 156,
+  "level": 32,
+  "position": 1,
+  "prompt": "Which of these is a transition metal?",
+  "options": [
+   "Scandium",
+   "Caesium",
+   "Xenon",
+   "Germanium"
+  ],
+  "answer_index": 0,
+  "explanation": "Scandium (Sc) is a transition metal. Predicted by Mendeleev before it was discovered.",
+  "topic": "Transition metals",
+  "element_number": 21,
+  "difficulty": 2
+ },
+ {
+  "id": 157,
+  "level": 32,
+  "position": 2,
+  "prompt": "Which element is used for this? Hip implants and lightweight aircraft parts",
+  "options": [
+   "Magnesium",
+   "Mercury",
+   "Chromium",
+   "Titanium"
+  ],
+  "answer_index": 3,
+  "explanation": "🦾 Titanium (Ti). As strong as steel but about 45% lighter.",
+  "topic": "Real-life applications",
+  "element_number": 22,
+  "difficulty": 2
+ },
+ {
+  "id": 158,
+  "level": 32,
+  "position": 3,
+  "prompt": "Pick out a transition metal:",
+  "options": [
+   "Krypton",
+   "Nitrogen",
+   "Ruthenium",
+   "Gallium"
+  ],
+  "answer_index": 2,
+  "explanation": "Ruthenium (Ru) is a transition metal. Named after Russia (Latin 'Ruthenia').",
+  "topic": "Transition metals",
+  "element_number": 44,
+  "difficulty": 2
+ },
+ {
+  "id": 159,
+  "level": 32,
+  "position": 4,
+  "prompt": "Which element is used for this? Electrical wiring and water pipes",
+  "options": [
+   "Copper",
+   "Nickel",
+   "Fluorine",
+   "Chromium"
+  ],
+  "answer_index": 0,
+  "explanation": "🔌 Copper (Cu). The Statue of Liberty is copper; it turned green from a patina.",
+  "topic": "Real-life applications",
+  "element_number": 29,
+  "difficulty": 2
+ },
+ {
+  "id": 160,
+  "level": 32,
+  "position": 5,
+  "prompt": "Spot a transition metal 👀",
+  "options": [
+   "Xenon",
+   "Nickel",
+   "Magnesium",
+   "Sulfur"
+  ],
+  "answer_index": 1,
+  "explanation": "Nickel (Ni) is a transition metal. Magnetic, like iron and cobalt.",
+  "topic": "Transition metals",
+  "element_number": 28,
+  "difficulty": 2
+ },
+ {
+  "id": 161,
+  "level": 33,
+  "position": 1,
+  "prompt": "Galvanising protects iron by coating it with ___.",
+  "options": [
+   "Zinc",
+   "Copper",
+   "Tin",
+   "Paint"
+  ],
+  "answer_index": 0,
+  "explanation": "Zinc is more reactive, so it corrodes first (sacrificial protection).",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 162,
+  "level": 33,
+  "position": 2,
+  "prompt": "Which test result shows Fe³⁺ ions with aqueous sodium hydroxide?",
+  "options": [
+   "Red-brown precipitate",
+   "Green precipitate",
+   "White precipitate",
+   "Blue precipitate"
+  ],
+  "answer_index": 0,
+  "explanation": "Fe²⁺ → green ppt; Fe³⁺ → red-brown ppt; Cu²⁺ → light blue ppt.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 163,
+  "level": 33,
+  "position": 3,
+  "prompt": "Which catalyst is used in the Contact process to make sulfuric acid?",
+  "options": [
+   "Nickel",
+   "Vanadium(V) oxide",
+   "Iron",
+   "Zinc oxide"
+  ],
+  "answer_index": 1,
+  "explanation": "V₂O₅ helps convert SO₂ into SO₃.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 164,
+  "level": 33,
+  "position": 4,
+  "prompt": "Where are the transition metals on the periodic table?",
+  "options": [
+   "In Group 18",
+   "In the central block between Groups 2 and 13",
+   "In the top row",
+   "In Group 1"
+  ],
+  "answer_index": 1,
+  "explanation": "The d-block: iron, copper, zinc and friends.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 165,
+  "level": 33,
+  "position": 5,
+  "prompt": "Steel is an alloy of iron mainly with ___.",
+  "options": [
+   "Zinc",
+   "Copper",
+   "Carbon",
+   "Aluminium"
+  ],
+  "answer_index": 2,
+  "explanation": "A small amount of carbon makes iron much harder. Add chromium for stainless steel.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 166,
+  "level": 34,
+  "position": 1,
+  "prompt": "Adding NaOH(aq) to a solution gives a light blue precipitate. Which ion is present?",
+  "options": [
+   "Zn²⁺",
+   "Fe³⁺",
+   "Fe²⁺",
+   "Cu²⁺"
+  ],
+  "answer_index": 3,
+  "explanation": "Copper(II) hydroxide is light blue.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 167,
+  "level": 34,
+  "position": 2,
+  "prompt": "Which catalyst is used in the Haber process to make ammonia?",
+  "options": [
+   "Copper",
+   "Iron",
+   "Platinum",
+   "Nickel"
+  ],
+  "answer_index": 1,
+  "explanation": "N₂ + 3H₂ ⇌ 2NH₃, with an iron catalyst.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 168,
+  "level": 34,
+  "position": 3,
+  "prompt": "Iron can form Fe²⁺ and Fe³⁺ ions. This shows transition metals have ___.",
+  "options": [
+   "Noble gas configurations",
+   "Variable oxidation states",
+   "No charge",
+   "Fixed charges"
+  ],
+  "answer_index": 1,
+  "explanation": "Variable oxidation states: one of their signature traits.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 169,
+  "level": 34,
+  "position": 4,
+  "prompt": "What is rust?",
+  "options": [
+   "Pure iron",
+   "Iron chloride",
+   "Hydrated iron(III) oxide",
+   "Copper oxide"
+  ],
+  "answer_index": 2,
+  "explanation": "Iron + oxygen + water → rust.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 170,
+  "level": 34,
+  "position": 5,
+  "prompt": "What colour is copper(II) sulfate solution?",
+  "options": [
+   "Colourless",
+   "Yellow",
+   "Blue",
+   "Green"
+  ],
+  "answer_index": 2,
+  "explanation": "Classic school-lab blue.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 171,
+  "level": 35,
+  "position": 1,
+  "prompt": "Compared to Group 1 metals, transition metals have ___.",
+  "options": [
+   "Lower densities",
+   "Higher reactivity with water",
+   "Lower melting points",
+   "Higher melting points and densities"
+  ],
+  "answer_index": 3,
+  "explanation": "Iron melts at 1538 °C; sodium melts at 98 °C.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 172,
+  "level": 35,
+  "position": 2,
+  "prompt": "Transition metals often act as ___.",
+  "options": [
+   "Noble gases",
+   "Indicators",
+   "Catalysts",
+   "Insulators"
+  ],
+  "answer_index": 2,
+  "explanation": "They speed up reactions without being used up.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 173,
+  "level": 35,
+  "position": 3,
+  "prompt": "Which TWO things are needed for iron to rust?",
+  "options": [
+   "Oxygen and water",
+   "Oxygen and carbon dioxide",
+   "Nitrogen and water",
+   "Salt and sunlight"
+  ],
+  "answer_index": 0,
+  "explanation": "No water or no oxygen means no rust. Salt just speeds it up.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 174,
+  "level": 35,
+  "position": 4,
+  "prompt": "Nickel is used as a catalyst to ___.",
+  "options": [
+   "Crack petroleum",
+   "Make ammonia",
+   "Make margarine (hydrogenating vegetable oils)",
+   "Make steel"
+  ],
+  "answer_index": 2,
+  "explanation": "Hydrogen adds to C=C bonds in oils, turning them solid.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 175,
+  "level": 35,
+  "position": 5,
+  "prompt": "Which property is typical of transition metals?",
+  "options": [
+   "They have very low melting points",
+   "They are very soft",
+   "They float on water",
+   "They form coloured compounds"
+  ],
+  "answer_index": 3,
+  "explanation": "Copper(II) sulfate is blue, iron(II) compounds are green, and so on.",
+  "topic": "Transition metals",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 176,
+  "level": 36,
+  "position": 1,
+  "prompt": "What ion does Potassium form?",
+  "options": [
+   "K⁻",
+   "K²⁻",
+   "K⁺",
+   "K²⁺"
+  ],
+  "answer_index": 2,
+  "explanation": "Potassium is in Group 1, so it forms K⁺ to get a full outer shell.",
+  "topic": "Chemical bonding",
+  "element_number": 19,
+  "difficulty": 2
+ },
+ {
+  "id": 177,
+  "level": 36,
+  "position": 2,
+  "prompt": "What ion does Nitrogen form?",
+  "options": [
+   "N³⁺",
+   "N³⁻",
+   "N²⁺",
+   "N⁻"
+  ],
+  "answer_index": 1,
+  "explanation": "Nitrogen is in Group 15, so it forms N³⁻ to get a full outer shell.",
+  "topic": "Chemical bonding",
+  "element_number": 7,
+  "difficulty": 2
+ },
+ {
+  "id": 178,
+  "level": 36,
+  "position": 3,
+  "prompt": "What ion does Sulfur form?",
+  "options": [
+   "S³⁺",
+   "S²⁻",
+   "S²⁺",
+   "S³⁻"
+  ],
+  "answer_index": 1,
+  "explanation": "Sulfur is in Group 16, so it forms S²⁻ to get a full outer shell.",
+  "topic": "Chemical bonding",
+  "element_number": 16,
+  "difficulty": 2
+ },
+ {
+  "id": 179,
+  "level": 36,
+  "position": 4,
+  "prompt": "What ion does Calcium form?",
+  "options": [
+   "Ca⁻",
+   "Ca³⁻",
+   "Ca²⁺",
+   "Ca⁺"
+  ],
+  "answer_index": 2,
+  "explanation": "Calcium is in Group 2, so it forms Ca²⁺ to get a full outer shell.",
+  "topic": "Chemical bonding",
+  "element_number": 20,
+  "difficulty": 2
+ },
+ {
+  "id": 180,
+  "level": 36,
+  "position": 5,
+  "prompt": "What ion does Aluminium form?",
+  "options": [
+   "Al⁺",
+   "Al²⁺",
+   "Al³⁺",
+   "Al³⁻"
+  ],
+  "answer_index": 2,
+  "explanation": "Aluminium is in Group 13, so it forms Al³⁺ to get a full outer shell.",
+  "topic": "Chemical bonding",
+  "element_number": 13,
+  "difficulty": 2
+ },
+ {
+  "id": 181,
+  "level": 37,
+  "position": 1,
+  "prompt": "What is the charge on an aluminium ion?",
+  "options": [
+   "2+",
+   "3-",
+   "13+",
+   "3+"
+  ],
+  "answer_index": 3,
+  "explanation": "Al is in Group 13 and loses 3 electrons.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 182,
+  "level": 37,
+  "position": 2,
+  "prompt": "When can ionic compounds conduct electricity?",
+  "options": [
+   "Only when cold",
+   "When molten or dissolved in water",
+   "Never",
+   "Only when solid"
+  ],
+  "answer_index": 1,
+  "explanation": "Ions must be free to move.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 183,
+  "level": 37,
+  "position": 3,
+  "prompt": "Simple covalent molecules like CO₂ usually have ___.",
+  "options": [
+   "Good electrical conductivity",
+   "Low melting and boiling points",
+   "Very high melting points",
+   "Metallic lustre"
+  ],
+  "answer_index": 1,
+  "explanation": "Only weak intermolecular forces need to be overcome.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 184,
+  "level": 37,
+  "position": 4,
+  "prompt": "Covalent bonding involves ___.",
+  "options": [
+   "Transferring electrons",
+   "Sharing pairs of electrons",
+   "Sharing protons",
+   "Free-moving electrons"
+  ],
+  "answer_index": 1,
+  "explanation": "Usually between non-metal atoms.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 185,
+  "level": 37,
+  "position": 5,
+  "prompt": "Metallic bonding is the attraction between ___.",
+  "options": [
+   "Positive ions and a sea of delocalised electrons",
+   "Shared electron pairs",
+   "Neutrons and electrons",
+   "Positive and negative ions"
+  ],
+  "answer_index": 0,
+  "explanation": "This is why metals conduct and can be bent into shape.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 186,
+  "level": 38,
+  "position": 1,
+  "prompt": "Water (H₂O) has which type of bonding?",
+  "options": [
+   "Ionic",
+   "No bonding",
+   "Covalent",
+   "Metallic"
+  ],
+  "answer_index": 2,
+  "explanation": "H and O are both non-metals, so they share electrons.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 187,
+  "level": 38,
+  "position": 2,
+  "prompt": "Which compound is covalent?",
+  "options": [
+   "Sodium chloride, NaCl",
+   "Methane, CH₄",
+   "Potassium bromide, KBr",
+   "Magnesium oxide, MgO"
+  ],
+  "answer_index": 1,
+  "explanation": "C and H are both non-metals.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 188,
+  "level": 38,
+  "position": 3,
+  "prompt": "Why can graphite conduct electricity?",
+  "options": [
+   "It has delocalised electrons between layers",
+   "It is wet",
+   "It contains ions",
+   "It is a metal"
+  ],
+  "answer_index": 0,
+  "explanation": "Each C uses only 3 electrons in bonds; the 4th is free to move.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 189,
+  "level": 38,
+  "position": 4,
+  "prompt": "What is the formula of calcium chloride?",
+  "options": [
+   "Ca₂Cl",
+   "CaCl₂",
+   "Ca₂Cl₃",
+   "CaCl"
+  ],
+  "answer_index": 1,
+  "explanation": "Ca²⁺ needs two Cl⁻ to balance.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 190,
+  "level": 38,
+  "position": 5,
+  "prompt": "What is the formula of aluminium oxide?",
+  "options": [
+   "Al₃O₂",
+   "AlO₃",
+   "Al₂O₃",
+   "AlO"
+  ],
+  "answer_index": 2,
+  "explanation": "2 × (+3) = +6 balances 3 × (-2) = -6.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 191,
+  "level": 39,
+  "position": 1,
+  "prompt": "Which has the HIGHEST melting point?",
+  "options": [
+   "Carbon dioxide",
+   "Methane",
+   "Water",
+   "Sodium chloride"
+  ],
+  "answer_index": 3,
+  "explanation": "Giant ionic lattice beats simple molecules.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 192,
+  "level": 39,
+  "position": 2,
+  "prompt": "Ionic bonding occurs between ___.",
+  "options": [
+   "Two non-metals",
+   "Two metals",
+   "Two noble gases",
+   "A metal and a non-metal"
+  ],
+  "answer_index": 3,
+  "explanation": "Metal gives electrons, non-metal takes them, and the opposite charges attract.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 193,
+  "level": 39,
+  "position": 3,
+  "prompt": "Why do ionic compounds have high melting points?",
+  "options": [
+   "Weak forces between molecules",
+   "Strong electrostatic attraction between oppositely charged ions",
+   "Shared electrons",
+   "They contain metals"
+  ],
+  "answer_index": 1,
+  "explanation": "Lots of energy is needed to break the giant ionic lattice.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 194,
+  "level": 39,
+  "position": 4,
+  "prompt": "In a dot-and-cross diagram of NaCl, how many electrons move from Na to Cl?",
+  "options": [
+   "7",
+   "2",
+   "1",
+   "8"
+  ],
+  "answer_index": 2,
+  "explanation": "One electron transfers: Na⁺ and Cl⁻.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 195,
+  "level": 39,
+  "position": 5,
+  "prompt": "Why are metals malleable (can be hammered into shape)?",
+  "options": [
+   "They are soft like sodium",
+   "They contain water",
+   "Layers of ions can slide over each other",
+   "Electrons are fixed"
+  ],
+  "answer_index": 2,
+  "explanation": "The electron sea keeps them bonded as the layers slide.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 196,
+  "level": 40,
+  "position": 1,
+  "prompt": "What is the formula of magnesium oxide?",
+  "options": [
+   "Mg₂O",
+   "Mg₂O₃",
+   "MgO₂",
+   "MgO"
+  ],
+  "answer_index": 3,
+  "explanation": "Mg²⁺ and O²⁻ balance 1:1.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 197,
+  "level": 40,
+  "position": 2,
+  "prompt": "What is the charge on a sulfide ion?",
+  "options": [
+   "2+",
+   "2-",
+   "1-",
+   "6-"
+  ],
+  "answer_index": 1,
+  "explanation": "S is in Group 16 and gains 2 electrons.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 198,
+  "level": 40,
+  "position": 3,
+  "prompt": "How many covalent bonds are in a nitrogen molecule (N₂)?",
+  "options": [
+   "A triple bond (3 shared pairs)",
+   "A double bond",
+   "A single bond",
+   "No bonds"
+  ],
+  "answer_index": 0,
+  "explanation": "Each N needs 3 more electrons, so they share 3 pairs.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 199,
+  "level": 40,
+  "position": 4,
+  "prompt": "Diamond has a very high melting point because it is a ___.",
+  "options": [
+   "Giant covalent structure",
+   "Metal",
+   "Ionic lattice",
+   "Simple molecule"
+  ],
+  "answer_index": 0,
+  "explanation": "Every carbon atom is strongly bonded to 4 others.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 200,
+  "level": 40,
+  "position": 5,
+  "prompt": "What is the formula of sodium oxide?",
+  "options": [
+   "NaO",
+   "Na₂O",
+   "NaO₂",
+   "Na₂O₂"
+  ],
+  "answer_index": 1,
+  "explanation": "Two Na⁺ balance one O²⁻.",
+  "topic": "Chemical bonding",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 201,
+  "level": 41,
+  "position": 1,
+  "prompt": "Which element is used for this? Steel for bridges and the catalyst in the Haber process",
+  "options": [
+   "Iron",
+   "Bromine",
+   "Lithium",
+   "Nitrogen"
+  ],
+  "answer_index": 0,
+  "explanation": "🏗️ Iron (Fe). Earth's core is mostly iron. Rusting is iron reacting with oxygen and water.",
+  "topic": "Real-life applications",
+  "element_number": 26,
+  "difficulty": 2
+ },
+ {
+  "id": 202,
+  "level": 41,
+  "position": 2,
+  "prompt": "Which element is used for this? Household smoke detectors",
+  "options": [
+   "Americium",
+   "Zinc",
+   "Chlorine",
+   "Nitrogen"
+  ],
+  "answer_index": 0,
+  "explanation": "🚨 Americium (Am). There may be a tiny speck of it in your home's smoke alarm.",
+  "topic": "Real-life applications",
+  "element_number": 95,
+  "difficulty": 2
+ },
+ {
+  "id": 203,
+  "level": 41,
+  "position": 3,
+  "prompt": "Which element is used for this? Coating steel food cans",
+  "options": [
+   "Silicon",
+   "Tin",
+   "Lithium",
+   "Barium"
+  ],
+  "answer_index": 1,
+  "explanation": "🥫 Tin (Sn). Tin cans are actually steel coated with tin.",
+  "topic": "Real-life applications",
+  "element_number": 50,
+  "difficulty": 2
+ },
+ {
+  "id": 204,
+  "level": 41,
+  "position": 4,
+  "prompt": "Which element is used for this? Antiseptic for cuts and testing for starch",
+  "options": [
+   "Iodine",
+   "Tin",
+   "Lead",
+   "Nickel"
+  ],
+  "answer_index": 0,
+  "explanation": "🩹 Iodine (I). Sublimes: solid turns straight into a purple gas.",
+  "topic": "Real-life applications",
+  "element_number": 53,
+  "difficulty": 2
+ },
+ {
+  "id": 205,
+  "level": 41,
+  "position": 5,
+  "prompt": "Computer chips are made mainly from ___.",
+  "options": [
+   "Carbon",
+   "Germanium only",
+   "Copper",
+   "Silicon"
+  ],
+  "answer_index": 3,
+  "explanation": "Silicon is a semiconductor.",
+  "topic": "Real-life applications",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 206,
+  "level": 42,
+  "position": 1,
+  "prompt": "Which element is used for this? Glowing red-orange advertising signs",
+  "options": [
+   "Europium",
+   "Lead",
+   "Plutonium",
+   "Neon"
+  ],
+  "answer_index": 3,
+  "explanation": "💡 Neon (Ne). Neon glows red-orange; other 'neon' sign colours come from other gases.",
+  "topic": "Real-life applications",
+  "element_number": 10,
+  "difficulty": 2
+ },
+ {
+  "id": 207,
+  "level": 42,
+  "position": 2,
+  "prompt": "Which element is used for this? Computer chips and solar panels",
+  "options": [
+   "Silver",
+   "Silicon",
+   "Barium",
+   "Neon"
+  ],
+  "answer_index": 1,
+  "explanation": "💻 Silicon (Si). Silicon Valley is named after it.",
+  "topic": "Real-life applications",
+  "element_number": 14,
+  "difficulty": 2
+ },
+ {
+  "id": 208,
+  "level": 42,
+  "position": 3,
+  "prompt": "Which element is used for this? Party balloons and cooling MRI magnets",
+  "options": [
+   "Carbon",
+   "Helium",
+   "Mercury",
+   "Silver"
+  ],
+  "answer_index": 1,
+  "explanation": "🎈 Helium (He). Breathing it makes your voice squeaky because sound travels faster in helium.",
+  "topic": "Real-life applications",
+  "element_number": 2,
+  "difficulty": 2
+ },
+ {
+  "id": 209,
+  "level": 42,
+  "position": 4,
+  "prompt": "Which element is used for this? Filling light bulbs and shielding gas in welding",
+  "options": [
+   "Chlorine",
+   "Silicon",
+   "Silver",
+   "Argon"
+  ],
+  "answer_index": 3,
+  "explanation": "🪔 Argon (Ar). Its name comes from Greek for 'lazy' because it barely reacts.",
+  "topic": "Real-life applications",
+  "element_number": 18,
+  "difficulty": 2
+ },
+ {
+  "id": 210,
+  "level": 42,
+  "position": 5,
+  "prompt": "Which element is used for this? Drink cans and kitchen foil",
+  "options": [
+   "Potassium",
+   "Neon",
+   "Copper",
+   "Aluminium"
+  ],
+  "answer_index": 3,
+  "explanation": "🥤 Aluminium (Al). Once more precious than gold. Napoleon III served guests on aluminium plates.",
+  "topic": "Real-life applications",
+  "element_number": 13,
+  "difficulty": 2
+ },
+ {
+  "id": 211,
+  "level": 43,
+  "position": 1,
+  "prompt": "Which gas keeps chip packets fresh and puffy?",
+  "options": [
+   "Nitrogen",
+   "Helium",
+   "Oxygen",
+   "Chlorine"
+  ],
+  "answer_index": 0,
+  "explanation": "Unreactive nitrogen stops the chips going stale and cushions them.",
+  "topic": "Real-life applications",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 212,
+  "level": 43,
+  "position": 2,
+  "prompt": "Which element is used for this? Main mineral in bones and teeth",
+  "options": [
+   "Calcium",
+   "Strontium",
+   "Silver",
+   "Copper"
+  ],
+  "answer_index": 0,
+  "explanation": "🦴 Calcium (Ca). The most common metal in your body.",
+  "topic": "Real-life applications",
+  "element_number": 20,
+  "difficulty": 2
+ },
+ {
+  "id": 213,
+  "level": 43,
+  "position": 3,
+  "prompt": "Which element is used for this? Galvanising iron to stop rust",
+  "options": [
+   "Tin",
+   "Americium",
+   "Nitrogen",
+   "Zinc"
+  ],
+  "answer_index": 3,
+  "explanation": "🛡️ Zinc (Zn). Zinc protects iron by sacrificing itself: it corrodes first.",
+  "topic": "Real-life applications",
+  "element_number": 30,
+  "difficulty": 2
+ },
+ {
+  "id": 214,
+  "level": 43,
+  "position": 4,
+  "prompt": "Which element is used for this? Car batteries and radiation shielding",
+  "options": [
+   "Lead",
+   "Silicon",
+   "Titanium",
+   "Neon"
+  ],
+  "answer_index": 0,
+  "explanation": "🔋 Lead (Pb). Romans used it for water pipes; 'plumbing' comes from its Latin name, plumbum.",
+  "topic": "Real-life applications",
+  "element_number": 82,
+  "difficulty": 2
+ },
+ {
+  "id": 215,
+  "level": 43,
+  "position": 5,
+  "prompt": "Which element is used for this? Super-strong magnets in earbuds and EV motors",
+  "options": [
+   "Gold",
+   "Bromine",
+   "Neodymium",
+   "Carbon"
+  ],
+  "answer_index": 2,
+  "explanation": "🎧 Neodymium (Nd). Neodymium magnets can lift 1,000 times their own weight.",
+  "topic": "Real-life applications",
+  "element_number": 60,
+  "difficulty": 2
+ },
+ {
+  "id": 216,
+  "level": 44,
+  "position": 1,
+  "prompt": "Which element is used for this? Fuel for nuclear power stations",
+  "options": [
+   "Gold",
+   "Uranium",
+   "Neodymium",
+   "Calcium"
+  ],
+  "answer_index": 1,
+  "explanation": "⚛️ Uranium (U). Named after the planet Uranus.",
+  "topic": "Real-life applications",
+  "element_number": 92,
+  "difficulty": 2
+ },
+ {
+  "id": 217,
+  "level": 44,
+  "position": 2,
+  "prompt": "Which element is used for this? The liquid metal in old thermometers",
+  "options": [
+   "Tungsten",
+   "Iron",
+   "Iodine",
+   "Mercury"
+  ],
+  "answer_index": 3,
+  "explanation": "🌡️ Mercury (Hg). The only metal that is liquid at room temperature.",
+  "topic": "Real-life applications",
+  "element_number": 80,
+  "difficulty": 2
+ },
+ {
+  "id": 218,
+  "level": 44,
+  "position": 3,
+  "prompt": "Phone and EV batteries mostly rely on which element?",
+  "options": [
+   "Sodium",
+   "Lead",
+   "Mercury",
+   "Lithium"
+  ],
+  "answer_index": 3,
+  "explanation": "Lithium-ion: light and energy-dense.",
+  "topic": "Real-life applications",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 219,
+  "level": 44,
+  "position": 4,
+  "prompt": "Which element is used for this? Blinding white sparks in fireworks and flares",
+  "options": [
+   "Magnesium",
+   "Titanium",
+   "Gallium",
+   "Tungsten"
+  ],
+  "answer_index": 0,
+  "explanation": "🎆 Magnesium (Mg). Burns with a blinding white light. Never look straight at it!",
+  "topic": "Real-life applications",
+  "element_number": 12,
+  "difficulty": 2
+ },
+ {
+  "id": 220,
+  "level": 44,
+  "position": 5,
+  "prompt": "Which metal is used for most electrical wiring?",
+  "options": [
+   "Gold",
+   "Lead",
+   "Iron",
+   "Copper"
+  ],
+  "answer_index": 3,
+  "explanation": "Great conductor, ductile and cheaper than silver.",
+  "topic": "Real-life applications",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 221,
+  "level": 45,
+  "position": 1,
+  "prompt": "Which element is used for this? Astronaut visors and treasure that never tarnishes",
+  "options": [
+   "Neodymium",
+   "Calcium",
+   "Gold",
+   "Zinc"
+  ],
+  "answer_index": 2,
+  "explanation": "🥇 Gold (Au). So unreactive that ancient gold treasure still shines today.",
+  "topic": "Real-life applications",
+  "element_number": 79,
+  "difficulty": 2
+ },
+ {
+  "id": 222,
+  "level": 45,
+  "position": 2,
+  "prompt": "Which element is used for this? Disinfecting swimming pools",
+  "options": [
+   "Tungsten",
+   "Neon",
+   "Iodine",
+   "Chlorine"
+  ],
+  "answer_index": 3,
+  "explanation": "🏊 Chlorine (Cl). A toxic green gas, yet half of table salt.",
+  "topic": "Real-life applications",
+  "element_number": 17,
+  "difficulty": 2
+ },
+ {
+  "id": 223,
+  "level": 45,
+  "position": 3,
+  "prompt": "Which element is in toothpaste to strengthen teeth?",
+  "options": [
+   "Fluorine (as fluoride)",
+   "Sodium",
+   "Chlorine",
+   "Calcium only"
+  ],
+  "answer_index": 0,
+  "explanation": "Fluoride makes enamel more resistant to acid.",
+  "topic": "Real-life applications",
+  "element_number": null,
+  "difficulty": 2
+ },
+ {
+  "id": 224,
+  "level": 45,
+  "position": 4,
+  "prompt": "Which element is used for this? Rechargeable batteries in phones and EVs",
+  "options": [
+   "Lithium",
+   "Europium",
+   "Zinc",
+   "Iodine"
+  ],
+  "answer_index": 0,
+  "explanation": "🔋 Lithium (Li). So light it floats on oil, and soft enough to cut with a knife.",
+  "topic": "Real-life applications",
+  "element_number": 3,
+  "difficulty": 2
+ },
+ {
+  "id": 225,
+  "level": 45,
+  "position": 5,
+  "prompt": "Which element is used for this? Anti-forgery glow on Euro banknotes",
+  "options": [
+   "Europium",
+   "Strontium",
+   "Nitrogen",
+   "Zinc"
+  ],
+  "answer_index": 0,
+  "explanation": "💶 Europium (Eu). Glows under UV light, which is why Euro notes use it.",
+  "topic": "Real-life applications",
+  "element_number": 63,
+  "difficulty": 2
+ },
+ {
+  "id": 226,
+  "level": 46,
+  "position": 1,
+  "prompt": "What ion does Lithium form?",
+  "options": [
+   "Li⁻",
+   "Li³⁺",
+   "Li²⁺",
+   "Li⁺"
+  ],
+  "answer_index": 3,
+  "explanation": "Lithium is in Group 1, so it forms Li⁺ to get a full outer shell.",
+  "topic": "Chemical bonding",
+  "element_number": 3,
+  "difficulty": 2
+ },
+ {
+  "id": 227,
+  "level": 46,
+  "position": 2,
+  "prompt": "What ion does Bromine form?",
+  "options": [
+   "Br⁻",
+   "Br²⁻",
+   "Br⁺",
+   "Br²⁺"
+  ],
+  "answer_index": 0,
+  "explanation": "Bromine is in Group 17, so it forms Br⁻ to get a full outer shell.",
+  "topic": "Chemical bonding",
+  "element_number": 35,
+  "difficulty": 2
+ },
+ {
+  "id": 228,
+  "level": 46,
+  "position": 3,
+  "prompt": "Element Z has configuration 2,8,8,2. Which statement is TRUE?",
+  "options": [
+   "It forms a Z²⁺ ion and is in Period 4",
+   "It is a noble gas",
+   "It is in Period 2",
+   "It forms a Z²⁻ ion"
+  ],
+  "answer_index": 0,
+  "explanation": "4 shells → Period 4; 2 outer electrons → Group 2, lost to form 2+. It's calcium.",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 229,
+  "level": 46,
+  "position": 4,
+  "prompt": "A metal X reacts slowly with cold water, and its compounds are white. X is most likely ___.",
+  "options": [
+   "Copper",
+   "Iron",
+   "Potassium",
+   "Magnesium"
+  ],
+  "answer_index": 3,
+  "explanation": "Mg reacts very slowly with cold water; Group 2 compounds are typically white.",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 230,
+  "level": 46,
+  "position": 5,
+  "prompt": "What is the chemical symbol for Mercury? 🌡️",
+  "options": [
+   "Me",
+   "Hg",
+   "My",
+   "Mer"
+  ],
+  "answer_index": 1,
+  "explanation": "Mercury = Hg. The only metal that is liquid at room temperature.",
+  "topic": "Names & symbols",
+  "element_number": 80,
+  "difficulty": 3
+ },
+ {
+  "id": 231,
+  "level": 47,
+  "position": 1,
+  "prompt": "What is the chemical symbol for Tin? 🥫",
+  "options": [
+   "Sb",
+   "Tn",
+   "Sn",
+   "Ti"
+  ],
+  "answer_index": 2,
+  "explanation": "Tin = Sn. Tin cans are actually steel coated with tin.",
+  "topic": "Names & symbols",
+  "element_number": 50,
+  "difficulty": 3
+ },
+ {
+  "id": 232,
+  "level": 47,
+  "position": 2,
+  "prompt": "An element is a shiny solid, conducts electricity and forms a basic oxide. It is most likely a ___.",
+  "options": [
+   "Noble gas",
+   "Non-metal",
+   "Halogen",
+   "Metal"
+  ],
+  "answer_index": 3,
+  "explanation": "All three are classic metal properties.",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 233,
+  "level": 47,
+  "position": 3,
+  "prompt": "Which oxide reacts with BOTH hydrochloric acid and sodium hydroxide?",
+  "options": [
+   "Calcium oxide",
+   "Sulfur dioxide",
+   "Copper(II) oxide",
+   "Zinc oxide"
+  ],
+  "answer_index": 3,
+  "explanation": "ZnO is amphoteric.",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 234,
+  "level": 47,
+  "position": 4,
+  "prompt": "What is the electronic configuration of Potassium (atomic number 19)?",
+  "options": [
+   "2,8,8,2",
+   "2,8,8,8",
+   "2,8,8,1",
+   "2,8,8"
+  ],
+  "answer_index": 2,
+  "explanation": "Fill shells 2, then 8, then 8: 2,8,8,1.",
+  "topic": "Electronic configuration",
+  "element_number": 19,
+  "difficulty": 3
+ },
+ {
+  "id": 235,
+  "level": 47,
+  "position": 5,
+  "prompt": "What is the chemical symbol for Lead? 🔋",
+  "options": [
+   "Pb",
+   "Ld",
+   "Pt",
+   "Le"
+  ],
+  "answer_index": 0,
+  "explanation": "Lead = Pb. Romans used it for water pipes; 'plumbing' comes from its Latin name, plumbum.",
+  "topic": "Names & symbols",
+  "element_number": 82,
+  "difficulty": 3
+ },
+ {
+  "id": 236,
+  "level": 48,
+  "position": 1,
+  "prompt": "Which species contains 10 electrons?",
+  "options": [
+   "Cl⁻",
+   "K⁺",
+   "Al³⁺",
+   "Ca²⁺"
+  ],
+  "answer_index": 2,
+  "explanation": "Al has 13 electrons; losing 3 leaves 10.",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 237,
+  "level": 48,
+  "position": 2,
+  "prompt": "What is the electronic configuration of Phosphorus (atomic number 15)?",
+  "options": [
+   "2,8,5",
+   "2,8,4",
+   "2,8,7",
+   "2,8,6"
+  ],
+  "answer_index": 0,
+  "explanation": "Fill shells 2, then 8, then 8: 2,8,5.",
+  "topic": "Electronic configuration",
+  "element_number": 15,
+  "difficulty": 3
+ },
+ {
+  "id": 238,
+  "level": 48,
+  "position": 3,
+  "prompt": "Astatine is below iodine. Which reaction is predicted to happen?",
+  "options": [
+   "Astatine is a colourless gas",
+   "Astatine reacts more vigorously than fluorine",
+   "Chlorine + sodium astatide → astatine displaced",
+   "Astatine + sodium chloride → chlorine displaced"
+  ],
+  "answer_index": 2,
+  "explanation": "More reactive Cl displaces less reactive At.",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 239,
+  "level": 48,
+  "position": 4,
+  "prompt": "X is in Group 2 and Y is in Group 17. What is the formula of their compound?",
+  "options": [
+   "X₂Y₇",
+   "XY₂",
+   "XY",
+   "X₂Y"
+  ],
+  "answer_index": 1,
+  "explanation": "X²⁺ + 2Y⁻ → XY₂",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 240,
+  "level": 48,
+  "position": 5,
+  "prompt": "What is the chemical symbol for Tungsten? 💡",
+  "options": [
+   "Tu",
+   "W",
+   "Tun",
+   "Tn"
+  ],
+  "answer_index": 1,
+  "explanation": "Tungsten = W. Highest melting point of any metal: over 3,400 °C.",
+  "topic": "Names & symbols",
+  "element_number": 74,
+  "difficulty": 3
+ },
+ {
+  "id": 241,
+  "level": 49,
+  "position": 1,
+  "prompt": "What is the chemical symbol for Gold? 🥇",
+  "options": [
+   "Au",
+   "Gd",
+   "Go",
+   "Ag"
+  ],
+  "answer_index": 0,
+  "explanation": "Gold = Au. So unreactive that ancient gold treasure still shines today.",
+  "topic": "Names & symbols",
+  "element_number": 79,
+  "difficulty": 3
+ },
+ {
+  "id": 242,
+  "level": 49,
+  "position": 2,
+  "prompt": "Which element has atomic number 29?",
+  "options": [
+   "Gold",
+   "Zinc",
+   "Copper",
+   "Lead"
+  ],
+  "answer_index": 2,
+  "explanation": "Atomic number 29 means 29 protons: Copper (Cu).",
+  "topic": "Names & symbols",
+  "element_number": 29,
+  "difficulty": 3
+ },
+ {
+  "id": 243,
+  "level": 49,
+  "position": 3,
+  "prompt": "Which element has atomic number 30?",
+  "options": [
+   "Platinum",
+   "Mercury",
+   "Uranium",
+   "Zinc"
+  ],
+  "answer_index": 3,
+  "explanation": "Atomic number 30 means 30 protons: Zinc (Zn).",
+  "topic": "Names & symbols",
+  "element_number": 30,
+  "difficulty": 3
+ },
+ {
+  "id": 244,
+  "level": 49,
+  "position": 4,
+  "prompt": "What is the chemical symbol for Silver? 🥈",
+  "options": [
+   "Si",
+   "Au",
+   "Sr",
+   "Ag"
+  ],
+  "answer_index": 3,
+  "explanation": "Silver = Ag. The best conductor of electricity of all metals.",
+  "topic": "Names & symbols",
+  "element_number": 47,
+  "difficulty": 3
+ },
+ {
+  "id": 245,
+  "level": 49,
+  "position": 5,
+  "prompt": "Which element has atomic number 35?",
+  "options": [
+   "Bromine",
+   "Nickel",
+   "Tin",
+   "Antimony"
+  ],
+  "answer_index": 0,
+  "explanation": "Atomic number 35 means 35 protons: Bromine (Br).",
+  "topic": "Names & symbols",
+  "element_number": 35,
+  "difficulty": 3
+ },
+ {
+  "id": 246,
+  "level": 50,
+  "position": 1,
+  "prompt": "Why is argon placed before potassium even though argon has a higher relative atomic mass?",
+  "options": [
+   "Potassium is radioactive",
+   "Argon is a metal",
+   "The table is ordered by proton number, not mass",
+   "It was a mistake"
+  ],
+  "answer_index": 2,
+  "explanation": "Ar has 18 protons, K has 19. Proton number wins.",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 247,
+  "level": 50,
+  "position": 2,
+  "prompt": "Which explains why potassium is MORE reactive than sodium?",
+  "options": [
+   "It has more neutrons",
+   "Its outer electron is further from the nucleus",
+   "It has fewer shells",
+   "It is denser"
+  ],
+  "answer_index": 1,
+  "explanation": "Weaker attraction → electron lost more easily.",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 248,
+  "level": 50,
+  "position": 3,
+  "prompt": "Which ion has the SAME electronic configuration as argon?",
+  "options": [
+   "F⁻",
+   "Na⁺",
+   "Mg²⁺",
+   "K⁺"
+  ],
+  "answer_index": 3,
+  "explanation": "K (2,8,8,1) loses 1 electron → 2,8,8 = argon.",
+  "topic": "Mixed challenge",
+  "element_number": null,
+  "difficulty": 3
+ },
+ {
+  "id": 249,
+  "level": 50,
+  "position": 4,
+  "prompt": "What is the chemical symbol for Antimony? 🔥",
+  "options": [
+   "Sn",
+   "Sb",
+   "Ay",
+   "An"
+  ],
+  "answer_index": 1,
+  "explanation": "Antimony = Sb. Its symbol Sb comes from the Latin 'stibium'.",
+  "topic": "Names & symbols",
+  "element_number": 51,
+  "difficulty": 3
+ },
+ {
+  "id": 250,
+  "level": 50,
+  "position": 5,
+  "prompt": "What is the chemical symbol for Iron? 🏗️",
+  "options": [
+   "In",
+   "Ir",
+   "Fe",
+   "Iro"
+  ],
+  "answer_index": 2,
+  "explanation": "Iron = Fe. Earth's core is mostly iron. Rusting is iron reacting with oxygen and water.",
+  "topic": "Names & symbols",
+  "element_number": 26,
+  "difficulty": 3
+ }
+]
